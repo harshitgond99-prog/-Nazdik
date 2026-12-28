@@ -1,0 +1,849 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent &amp; Seller Dashboard — Vastu &amp; Co.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1767cbc7246c49a3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F59E0B',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'light-primary': '#111315',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#272A2E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#3B5BDB',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE7FF',
+        'light-on-secondary-container': '#111315',
+        'light-tertiary': '#005C7A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E1F3FF',
+        'light-on-tertiary-container': '#003547',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F8F9FB',
+        'light-on-background': '#111315',
+        'light-surface': '#F8F9FB',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F6',
+        'light-surface-container': '#ECEEF2',
+        'light-surface-container-high': '#E5E7EB',
+        'light-surface-container-highest': '#D1D5DB',
+        'light-on-surface': '#111315',
+        'light-surface-variant': '#F3EFEA',
+        'light-on-surface-variant': '#525866',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#111315',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#DCE7FF',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#111315',
+        'dark-primary-container': '#272A2E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#93C5FD',
+        'dark-on-secondary': '#111315',
+        'dark-secondary-container': '#1E3A8A',
+        'dark-on-secondary-container': '#DCE7FF',
+        'dark-tertiary': '#7DD1FA',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#005C7A',
+        'dark-on-tertiary-container': '#E1F3FF',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0F1115',
+        'dark-on-background': '#F8F9FB',
+        'dark-surface': '#0F1115',
+        'dark-surface-dim': '#0F1115',
+        'dark-surface-bright': '#272A2E',
+        'dark-surface-container-lowest': '#16181D',
+        'dark-surface-container-low': '#1E2026',
+        'dark-surface-container': '#252830',
+        'dark-surface-container-high': '#2E323B',
+        'dark-surface-container-highest': '#3A3F4B',
+        'dark-on-surface': '#F8F9FB',
+        'dark-surface-variant': '#252830',
+        'dark-on-surface-variant': '#9CA3AF',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#2E323B',
+        'dark-inverse-surface': '#F8F9FB',
+        'dark-inverse-on-surface': '#111315',
+        'dark-inverse-primary': '#111315',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .flip-btn-wrap { perspective: 900px; }
+    .flip-btn-inner {
+      position: relative;
+      width: 100%;
+      height: 52px;
+      transform-style: preserve-3d;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .flip-btn-inner.is-flipped { transform: rotateX(180deg); }
+    .flip-btn-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .flip-btn-back { transform: rotateX(180deg); }
+    @keyframes animFadeDown {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes animFadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .anim-header { animation: animFadeDown 340ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .anim-up-1 { animation: animFadeUp 360ms 60ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .anim-up-2 { animation: animFadeUp 380ms 120ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    button, a { transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), background-color 160ms ease; }
+    button:active, a:active { transform: scale(0.97); }
+    @media (prefers-reduced-motion: reduce) {
+      .anim-header, .anim-up-1, .anim-up-2 { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    /* Tactile Matte & Soft Ambient Elevation */
+    button[class~="bg-light-secondary"], a[class~="bg-light-secondary"],
+    button[class~="bg-light-primary"], a[class~="bg-light-primary"],
+    .flip-btn-face {
+      box-shadow: 0 2px 6px rgba(17,19,21,0.10), 0 6px 14px -4px rgba(59,91,219,0.22);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease, opacity 140ms ease;
+    }
+    button[class~="bg-light-secondary-container"], a[class~="bg-light-secondary-container"] {
+      box-shadow: inset 0 0 0 1px rgba(59,91,219,0.12), 0 1px 2px rgba(15,23,42,0.04);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease;
+    }
+    button[class~="bg-light-surface-container-lowest"], a[class~="bg-light-surface-container-lowest"],
+    button[class~="bg-light-surface-container-low"], a[class~="bg-light-surface-container-low"],
+    button[class~="bg-white"], a[class~="bg-white"] {
+      box-shadow: 0 1px 3px rgba(15,23,42,0.06), 0 1px 2px rgba(15,23,42,0.04);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease, background-color 140ms ease;
+    }
+    span[class*="justify-center"][class*="shrink-0"]:not([class*="px-"]):has(> .material-symbols-outlined),
+    div[class*="justify-center"][class*="shrink-0"]:not([class*="px-"]):has(> .material-symbols-outlined) {
+      box-shadow: inset 0 0 0 1px rgba(15,23,42,0.05), 0 1px 2px rgba(15,23,42,0.04);
+    }
+</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface-container-lowest flex flex-col relative">
+
+    <!-- Header -->
+    <header class="anim-header px-page-margin pt-4 pb-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVmpmy25lJY2BmAHP8p0tchlz1rayYAFc4MSLOm5JkqC2INpVx3G2Fu6U2_3Q-Kfa_Zu4oY6wMeVRUUYA9jWunxlkxU1qbWMaZn-Q7xyqulGEt-gtU7bh1lbnp4qQud7UsmAhTUIHonDDO0S0wkj5JJhaEuFhfFvgh9TQp5ahWIzHC9Ti2BJt8albTiYeKZ26GtlOM5ZFasUJMMawRGVfyMypaNQcxkwAJhz09cjsPq-784l0" alt="Rohan Malhotra" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant/80 shadow-sm" data-stitch-original-src="c278b4166a5e0d3c===../../images/agent_rohan.jpg">
+        <div class="flex flex-col">
+          <span class="font-body text-body-sm text-light-on-surface-variant">Agent Studio</span>
+          <span class="font-title text-title-md font-semibold text-light-on-surface">Rohan Malhotra</span>
+        </div>
+      </div>
+      
+    </header>
+
+    <main class="flex-1 px-page-margin pb-28 flex flex-col gap-5">
+
+      <!-- KPI Strip -->
+      <section class="anim-up-1" aria-label="Agent metrics">
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface mb-3">Portfolio Overview</h1>
+        <div class="grid grid-cols-3 gap-2.5">
+          <div class="p-3.5 rounded-2xl bg-light-surface-container-low flex flex-col gap-1">
+            <span class="font-mono text-mono-lg font-bold text-light-on-surface tabular-nums">12</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Active</span>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-light-surface-container-low flex flex-col gap-1">
+            <span class="font-mono text-mono-lg font-bold text-light-primary tabular-nums">48</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Leads</span>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-light-surface-container-low flex flex-col gap-1">
+            <span class="font-mono text-mono-lg font-bold text-light-on-surface tabular-nums">6</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Tours</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pill Tabs -->
+      <section class="anim-up-2 flex flex-col gap-4" aria-label="Dashboard sections">
+        <div role="tablist" aria-label="Agent views" class="flex items-center gap-2 overflow-x-auto pb-1">
+          <button role="tab" data-panel="panel-listings" aria-selected="false" class="dash-tab shrink-0 px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md">Listings</button>
+          <button role="tab" data-panel="panel-leads" aria-selected="false" class="dash-tab shrink-0 px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md">Leads</button>
+          <button role="tab" data-panel="panel-tours" aria-selected="false" class="dash-tab shrink-0 px-4 py-2 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md">Tours</button>
+          <button role="tab" id="tab-post" data-panel="panel-post" aria-selected="true" class="dash-tab shrink-0 px-4 py-2 rounded-full bg-light-primary text-white font-label text-label-md">Post New</button>
+        </div>
+
+        <!-- Panel 1: Listings -->
+        <div id="panel-listings" role="tabpanel" hidden class="dash-panel flex flex-col gap-3">
+          <article class="p-3.5 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/70 shadow-sm flex flex-col gap-3">
+            <div class="flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4ugeYSaUkE5__8DktHOmOViTnYTRSS95y7xUUwndhJUGVTtTbnhL8vsbIzHGr0L9fuglz_Z1Gv3v6xfUmXltNNzSYtT5REljwx5zjYcOzCzSn6WGyH_ZyG1gfTgG7xWsQXhpob3ALPL9aK2cDrgNyrdvFP5jQgIgbdEH8soD-bxZaFrPVjlklxO3-O3u6v27q6JxM7tpDvx0zGOhXhS79pQ_tqCp1d9pQS2Vu9OqFkH_guCTUzfndVrLxdNiZNg" alt="Saffron Courtyard Villa" class="w-16 h-16 rounded-xl object-cover shrink-0" data-stitch-original-src="3df1f9d84afa1f73===../../images/prop_terracotta_villa.jpg">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <h2 class="font-title text-title-md font-semibold text-light-on-surface truncate">Saffron Courtyard Villa</h2>
+                  <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 font-label text-label-sm">Live</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Vasant Vihar • 1,240 views</p>
+                <span class="font-title text-label-lg font-bold text-light-primary tabular-nums">₹3.40 Cr</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a href="../property-detail/PropertyDetail.html" class="py-2 text-center rounded-full bg-light-surface-container-low text-light-primary font-label text-label-md font-semibold">Preview</a>
+              <button type="button" class="py-2 rounded-full bg-light-primary text-white font-label text-label-md font-semibold">Boost</button>
+            </div>
+          </article>
+
+          <article class="p-3.5 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/70 shadow-sm flex flex-col gap-3">
+            <div class="flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJJzCUGAUYsfA3o2VXPo9iCaCzkJH2wVDl7ibRZScS-XejMBLPEgEjbUPyarHavYVqEUm9R1RpAHHjzlzdoEKB4aPDFpQ0EaD7y0noKLkIw_jNf2tvpyt-rUMAUb1ISyTknJQu9UYS1-S16StDYaKGlmSjJOIeiQhvCWdxLYvZZVOiO1Z-6Nu3WWALZaiosLycSvAHeZUSB0mdw-2GBoVDXRWFMwnMdkEGLyceX8VvhOiXVwAAu577-NX2tbKcj1g" alt="Veranda Sky Loft" class="w-16 h-16 rounded-xl object-cover shrink-0" data-stitch-original-src="c39e94771c166e16===../../images/prop_penthouse_terrace.jpg">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <h2 class="font-title text-title-md font-semibold text-light-on-surface truncate">Veranda Sky Loft</h2>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm">Draft</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Banjara Hills • Rent</p>
+                <span class="font-title text-label-lg font-bold text-light-primary tabular-nums">₹62,000/mo</span>
+              </div>
+            </div>
+            <button type="button" class="w-full py-2 rounded-full bg-light-primary text-white font-label text-label-md font-semibold">Publish</button>
+          </article>
+        </div>
+
+        <!-- Panel 2: Leads -->
+        <div id="panel-leads" role="tabpanel" hidden class="dash-panel flex flex-col gap-3">
+          <article class="p-4 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/70 shadow-sm flex flex-col gap-2">
+            <div class="flex items-baseline justify-between">
+              <h2 class="font-title text-title-md font-semibold text-light-on-surface">Ananya Deshmukh</h2>
+              <span class="font-mono text-mono-sm font-semibold text-light-primary tabular-nums">₹3.5 Cr</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Interested in Saffron Courtyard Villa • Pre-approved loan</p>
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <button type="button" class="py-2 rounded-full bg-light-primary text-white font-label text-label-md font-semibold">Call Buyer</button>
+              <button type="button" class="py-2 rounded-full bg-light-surface-container-low text-light-primary font-label text-label-md font-semibold">WhatsApp</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Panel 3: Tours -->
+        <div id="panel-tours" role="tabpanel" hidden class="dash-panel flex flex-col gap-3">
+          <article class="p-4 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/70 shadow-sm flex items-center justify-between gap-2">
+            <div>
+              <span class="font-label text-label-sm font-semibold text-light-primary">TODAY • 4:30 PM</span>
+              <h2 class="font-title text-title-md font-semibold text-light-on-surface">Meera &amp; Kabir Kapoor</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Saffron Courtyard Villa</p>
+            </div>
+            <button type="button" class="px-4 py-2 rounded-full bg-light-primary text-white font-label text-label-sm font-semibold">Confirm</button>
+          </article>
+        </div>
+
+        <!-- Panel 4: Post New -->
+        <div id="panel-post" role="tabpanel" class="dash-panel p-4 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="font-title text-title-lg text-light-on-surface">List a Property</h2>
+            <div class="flex items-center gap-1 p-1 rounded-full bg-light-surface-container-low" role="group" aria-label="Listing purpose">
+              <button type="button" data-intent="Sell" class="intent-chip px-3 py-1 rounded-full bg-light-primary text-white font-label text-label-sm">Sell</button>
+              <button type="button" data-intent="Rent" class="intent-chip px-3 py-1 rounded-full text-light-on-surface-variant font-label text-label-sm">Rent</button>
+            </div>
+          </div>
+
+          <!-- Property Type Options -->
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Property Type</span>
+            <div class="grid grid-cols-3 gap-2" role="group" aria-label="Property type">
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-primary text-white font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">villa</span>
+                <span class="truncate">Villa</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">holiday_village</span>
+                <span class="truncate">Farmhouse</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">apartment</span>
+                <span class="truncate">Apartment</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">home</span>
+                <span class="truncate">House</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">cottage</span>
+                <span class="truncate">Bungalow</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">landscape</span>
+                <span class="truncate">Plot</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">deck</span>
+                <span class="truncate">Penthouse</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">home_work</span>
+                <span class="truncate">Duplex</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">meeting_room</span>
+                <span class="truncate">Studio</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">night_shelter</span>
+                <span class="truncate">PG / Hostel</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">storefront</span>
+                <span class="truncate">Shop</span>
+              </button>
+              <button type="button" class="prop-type-chip flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">domain</span>
+                <span class="truncate">Office</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- BHK Configuration -->
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Configuration</span>
+            <div class="flex items-center gap-2 overflow-x-auto pb-0.5" role="group" aria-label="Configuration">
+              <button type="button" class="bhk-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-sm">1 BHK</button>
+              <button type="button" class="bhk-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-sm">2 BHK</button>
+              <button type="button" class="bhk-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-primary text-white font-label text-label-sm">3 BHK</button>
+              <button type="button" class="bhk-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-sm">4+ BHK</button>
+            </div>
+          </div>
+
+          <!-- Bachelor Rent & Minimum People Section -->
+          <div class="p-3.5 rounded-2xl bg-light-surface-container-low border border-light-outline-variant/80 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <span class="w-9 h-9 rounded-xl bg-light-secondary-container text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+                </span>
+                <div class="min-w-0">
+                  <p class="font-title text-label-lg text-light-on-surface">Bachelors Allowed (Rent)</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Allow bachelor tenants on rent</p>
+                </div>
+              </div>
+              <button type="button" id="bachelor-toggle" role="switch" aria-checked="true" aria-label="Allow bachelors on rent" class="w-12 h-7 rounded-full bg-light-primary p-1 flex items-center justify-end transition-all duration-state-change ease-state-change shrink-0 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="w-5 h-5 rounded-full bg-light-surface-container-lowest shadow-sm"></span>
+              </button>
+            </div>
+
+            <div id="bachelor-details" class="pt-2.5 border-t border-light-outline-variant flex flex-col gap-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex flex-col">
+                  <label for="bachelor-min-input" class="font-label text-label-md text-light-on-surface">Minimum People</label>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Min. bachelor tenants</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-light-surface-container-lowest rounded-full p-1 border border-light-outline-variant shadow-sm">
+                  <button type="button" id="bachelor-min-minus" aria-label="Decrease minimum people" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container active:scale-95 flex items-center justify-center font-title text-title-md">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">remove</span>
+                  </button>
+                  <input id="bachelor-min-input" type="number" min="1" max="12" value="2" aria-label="Minimum number of bachelors" class="w-10 text-center bg-transparent border-0 p-0 font-mono text-mono-md text-light-on-surface tabular-nums focus:ring-0">
+                  <button type="button" id="bachelor-min-plus" aria-label="Increase minimum people" class="w-8 h-8 rounded-full bg-light-secondary-container text-light-on-secondary-container hover:bg-light-surface-container active:scale-95 flex items-center justify-center font-title text-title-md">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-1.5 overflow-x-auto pb-0.5" role="group" aria-label="Bachelor preference">
+                <button type="button" class="bachelor-type-chip shrink-0 px-3 py-1 rounded-full bg-light-primary text-white font-label text-label-sm">Any Bachelor</button>
+                <button type="button" class="bachelor-type-chip shrink-0 px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm">Working</button>
+                <button type="button" class="bachelor-type-chip shrink-0 px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm">Students</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Photo Upload -->
+          <div class="flex flex-col gap-2.5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm font-semibold text-light-on-surface-variant">Property Photos</span>
+              <span id="photo-count" class="px-2.5 py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm font-semibold text-light-on-surface tabular-nums">0/8</span>
+            </div>
+            <label for="gallery-upload" class="cursor-pointer p-4 rounded-2xl bg-light-surface-container-low/80 border-2 border-dashed border-light-outline-variant hover:border-light-primary flex flex-col items-center text-center gap-2.5 transition-colors duration-state-change ease-state-change">
+              <span class="w-11 h-11 rounded-full bg-light-primary text-white flex items-center justify-center shadow-sm">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_a_photo</span>
+              </span>
+              <div class="flex flex-col gap-0.5">
+                <span class="font-title text-title-md font-semibold text-light-on-surface">Upload Property Photos</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Tap to add cover shot &amp; up to 8 angles</span>
+              </div>
+              <div class="w-full grid grid-cols-3 gap-2 pt-1">
+                <div class="py-2 px-2 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/80 flex items-center justify-center gap-1.5 text-light-on-surface">
+                  <span class="material-symbols-outlined text-[15px] text-light-primary" aria-hidden="true">home</span>
+                  <span class="font-label text-[11px] font-semibold">Exterior</span>
+                </div>
+                <div class="py-2 px-2 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/80 flex items-center justify-center gap-1.5 text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">weekend</span>
+                  <span class="font-label text-[11px] font-medium">Living</span>
+                </div>
+                <div class="py-2 px-2 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/80 flex items-center justify-center gap-1.5 text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">bed</span>
+                  <span class="font-label text-[11px] font-medium">Bedroom</span>
+                </div>
+              </div>
+            </label>
+            <input id="gallery-upload" type="file" accept="image/*" multiple class="sr-only">
+            <div id="upload-previews" class="hidden grid-cols-4 gap-2 pt-1"></div>
+          </div>
+
+          <!-- Mobile Number & Quick Verification -->
+          <div class="flex flex-col gap-2">
+            <label for="seller-mobile" class="font-label text-label-sm text-light-on-surface-variant">Mobile Number (WhatsApp / Call)</label>
+            <div class="flex items-center gap-2 bg-light-surface-container-low rounded-full pl-3.5 pr-1.5 py-1.5">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0">+91</span>
+              <input id="seller-mobile" type="tel" inputmode="numeric" maxlength="10" placeholder="98765 43210" class="flex-1 min-w-0 bg-transparent border-0 rounded-full px-1 font-mono text-body-md text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+              
+            </div>
+          </div>
+
+          <!-- Core Property Details -->
+          <input type="text" placeholder="Property title (e.g. Green Valley Farmhouse)" class="w-full px-4 py-3 bg-light-surface-container-low border-0 rounded-full text-body-md text-light-on-surface placeholder:text-light-on-surface-variant">
+          <div id="listing-location-wrap" class="relative flex flex-col gap-1.5">
+            <label for="listing-location-input" class="sr-only">Search Locality, City or State</label>
+            <div class="w-full bg-light-surface-container-low rounded-full px-3.5 py-2.5 flex items-center gap-2 focus-within:ring-2 focus-within:ring-light-secondary focus-within:bg-light-surface-container-lowest transition-all">
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">location_on</span>
+              <input id="listing-location-input" type="text" autocomplete="off" placeholder="Search Area, City or State..." class="flex-1 min-w-0 bg-transparent border-0 p-0 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+              <button type="button" id="listing-location-clear" hidden aria-label="Clear location" class="w-6 h-6 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+              </button>
+            </div>
+            <div id="listing-location-chip" hidden class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container self-start">
+              <span class="material-symbols-outlined text-body-sm text-light-primary" aria-hidden="true">verified</span>
+              <span id="listing-location-chip-text" class="font-label text-label-sm"></span>
+            </div>
+            <div id="listing-location-results" hidden class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant shadow-lg divide-y divide-light-outline-variant/60">
+              <!-- Populated dynamically on search -->
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <input type="text" placeholder="Price (₹)" class="w-full px-4 py-3 bg-light-surface-container-low border-0 rounded-full font-mono text-body-md text-light-on-surface placeholder:text-light-on-surface-variant">
+            <input type="number" placeholder="Area (sq.ft)" class="w-full px-4 py-3 bg-light-surface-container-low border-0 rounded-full font-mono text-body-md text-light-on-surface placeholder:text-light-on-surface-variant">
+          </div>
+          <button type="button" id="publish-btn" class="flip-btn-wrap w-full rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary active:scale-[0.98] transition-transform duration-150">
+            <span class="flip-btn-inner block">
+              <span class="flip-btn-face rounded-full bg-light-primary text-white shadow-md font-label text-label-lg flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">rocket_launch</span>
+                <span>Publish Listing</span>
+              </span>
+              <span class="flip-btn-face flip-btn-back rounded-full bg-emerald-700 text-white shadow-md font-label text-label-lg flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span>Added</span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <nav id="bottom-pill-nav" aria-label="Primary navigation" class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[358px] max-w-[calc(100%-32px)] h-[62px] rounded-full bg-light-primary px-2 flex items-center justify-between gap-1 shadow-lg border border-white/10 z-30 select-none">
+      <a href="../home-discovery/HomeDiscovery.html" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Home</span>
+      </a>
+      <a href="../map-search/MapSearch.html" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">explore</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Explore</span>
+      </a>
+      <a href="../agent-dashboard/AgentDashboard.html#panel-post" aria-current="page" class="h-11 px-3.5 rounded-full bg-white text-light-primary flex items-center justify-center gap-1.5 shadow-sm shrink-0">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">add_circle</span>
+        <span class="font-label text-[12px] font-bold leading-none tracking-tight">Listing</span>
+      </a>
+      <a href="../saved-properties/SavedProperties.html" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Saved</span>
+      </a>
+      <a href="../profile-settings/ProfileSettings.html" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    function activateDashTab(tab) {
+      document.querySelectorAll('.dash-tab').forEach((t) => {
+        t.setAttribute('aria-selected', 'false');
+        t.classList.remove('bg-light-secondary', 'bg-light-primary', 'text-white', 'text-light-on-primary');
+        t.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'shadow-sm');
+      });
+      tab.setAttribute('aria-selected', 'true');
+      tab.classList.add('bg-light-primary', 'text-white');
+      tab.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'shadow-sm');
+      document.querySelectorAll('.dash-panel').forEach((p) => { p.hidden = true; });
+      document.getElementById(tab.dataset.panel).hidden = false;
+    }
+    document.querySelectorAll('.dash-tab').forEach((tab) => {
+      tab.addEventListener('click', () => activateDashTab(tab));
+    });
+    document.getElementById('quick-post-btn')?.addEventListener('click', () => {
+      activateDashTab(document.getElementById('tab-post'));
+    });
+
+    function wireChipGroup(selector, activeClasses, inactiveClasses) {
+      document.querySelectorAll(selector).forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll(selector).forEach((b) => {
+            b.classList.remove(...activeClasses);
+            b.classList.add(...inactiveClasses);
+          });
+          btn.classList.remove(...inactiveClasses);
+          btn.classList.add(...activeClasses);
+        });
+      });
+    }
+    wireChipGroup('.intent-chip', ['bg-light-primary', 'text-white'], ['text-light-on-surface-variant']);
+    wireChipGroup('.prop-type-chip', ['bg-light-primary', 'text-white'], ['bg-light-surface-container-low', 'text-light-on-surface']);
+    wireChipGroup('.bhk-chip', ['bg-light-primary', 'text-white'], ['bg-light-surface-container-low', 'text-light-on-surface']);
+    wireChipGroup('.bachelor-type-chip', ['bg-light-primary', 'text-white'], ['bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant']);
+
+    const bachelorToggle = document.getElementById('bachelor-toggle');
+    const bachelorDetails = document.getElementById('bachelor-details');
+    bachelorToggle.addEventListener('click', () => {
+      const enabled = bachelorToggle.getAttribute('aria-checked') === 'true';
+      const next = !enabled;
+      bachelorToggle.setAttribute('aria-checked', next ? 'true' : 'false');
+      bachelorToggle.classList.toggle('justify-end', next);
+      bachelorToggle.classList.toggle('justify-start', !next);
+      bachelorToggle.classList.toggle('bg-light-primary', next);
+      bachelorToggle.classList.toggle('bg-light-surface-container-highest', !next);
+      bachelorDetails.hidden = !next;
+    });
+
+    const bachelorMinInput = document.getElementById('bachelor-min-input');
+    document.getElementById('bachelor-min-minus').addEventListener('click', () => {
+      const val = Math.max(1, (parseInt(bachelorMinInput.value, 10) || 1) - 1);
+      bachelorMinInput.value = val;
+    });
+    document.getElementById('bachelor-min-plus').addEventListener('click', () => {
+      const val = Math.min(12, (parseInt(bachelorMinInput.value, 10) || 1) + 1);
+      bachelorMinInput.value = val;
+    });
+
+    const galleryInput = document.getElementById('gallery-upload');
+    const previewGrid = document.getElementById('upload-previews');
+    const photoCount = document.getElementById('photo-count');
+    let uploadedFiles = [];
+
+    function renderPreviews() {
+      photoCount.textContent = `${uploadedFiles.length}/8`;
+      if (uploadedFiles.length === 0) {
+        previewGrid.classList.add('hidden');
+        previewGrid.classList.remove('grid');
+        previewGrid.innerHTML = '';
+        return;
+      }
+      previewGrid.classList.remove('hidden');
+      previewGrid.classList.add('grid');
+      previewGrid.innerHTML = '';
+      uploadedFiles.forEach((file, idx) => {
+        const wrap = document.createElement('div');
+        wrap.className = 'relative aspect-square rounded-sm overflow-hidden bg-light-surface-container-low';
+        const img = document.createElement('img');
+        img.src = URL.createObjectURL(file);
+        img.alt = file.name;
+        img.className = 'w-full h-full object-cover';
+        const rm = document.createElement('button');
+        rm.type = 'button';
+        rm.setAttribute('aria-label', 'Remove photo');
+        rm.className = 'absolute top-1 right-1 w-5 h-5 rounded-full bg-light-primary/80 text-light-on-primary flex items-center justify-center text-label-sm';
+        rm.textContent = '×';
+        rm.addEventListener('click', () => {
+          uploadedFiles.splice(idx, 1);
+          renderPreviews();
+        });
+        wrap.appendChild(img);
+        wrap.appendChild(rm);
+        previewGrid.appendChild(wrap);
+      });
+    }
+
+    galleryInput.addEventListener('change', (e) => {
+      const incoming = Array.from(e.target.files || []);
+      uploadedFiles = uploadedFiles.concat(incoming).slice(0, 8);
+      renderPreviews();
+    });
+
+    document.getElementById('send-otp-btn')?.addEventListener('click', (e) => {
+      e.target.textContent = 'OTP Sent ✓';
+    });
+    const publishBtn = document.getElementById('publish-btn');
+    const publishInner = publishBtn.querySelector('.flip-btn-inner');
+    let flipTimer = null;
+    publishBtn.addEventListener('click', () => {
+      clearTimeout(flipTimer);
+      publishInner.classList.add('is-flipped');
+      flipTimer = setTimeout(() => {
+        publishInner.classList.remove('is-flipped');
+      }, 1600);
+    });
+
+    // Smart Area / City / State Location Autocomplete
+    (function initLocationAutocomplete() {
+      const DEFAULT_LOCATIONS = [
+        { area: 'DLF Phase 4', city: 'Gurugram', state: 'Haryana' },
+        { area: 'Sohna Road', city: 'Gurugram', state: 'Haryana' },
+        { area: 'Golf Course Road', city: 'Gurugram', state: 'Haryana' },
+        { area: 'Vasant Vihar', city: 'New Delhi', state: 'Delhi NCR' },
+        { area: 'Hauz Khas', city: 'New Delhi', state: 'Delhi NCR' },
+        { area: 'Dwarka Sector 12', city: 'New Delhi', state: 'Delhi NCR' },
+        { area: 'Sector 62', city: 'Noida', state: 'Uttar Pradesh' },
+        { area: 'Sector 150', city: 'Noida', state: 'Uttar Pradesh' },
+        { area: 'Indirapuram', city: 'Ghaziabad', state: 'Uttar Pradesh' },
+        { area: 'Gomti Nagar', city: 'Lucknow', state: 'Uttar Pradesh' },
+        { area: 'Bandra West', city: 'Mumbai', state: 'Maharashtra' },
+        { area: 'Andheri West', city: 'Mumbai', state: 'Maharashtra' },
+        { area: 'Powai', city: 'Mumbai', state: 'Maharashtra' },
+        { area: 'Koregaon Park', city: 'Pune', state: 'Maharashtra' },
+        { area: 'Baner', city: 'Pune', state: 'Maharashtra' },
+        { area: 'Indiranagar', city: 'Bengaluru', state: 'Karnataka' },
+        { area: 'Whitefield', city: 'Bengaluru', state: 'Karnataka' },
+        { area: 'Koramangala', city: 'Bengaluru', state: 'Karnataka' },
+        { area: 'Jubilee Hills', city: 'Hyderabad', state: 'Telangana' },
+        { area: 'Gachibowli', city: 'Hyderabad', state: 'Telangana' },
+        { area: 'Adyar', city: 'Chennai', state: 'Tamil Nadu' },
+        { area: 'Anna Nagar', city: 'Chennai', state: 'Tamil Nadu' },
+        { area: 'Salt Lake Sector V', city: 'Kolkata', state: 'West Bengal' },
+        { area: 'New Town', city: 'Kolkata', state: 'West Bengal' },
+        { area: 'Vaishali Nagar', city: 'Jaipur', state: 'Rajasthan' },
+        { area: 'Malviya Nagar', city: 'Jaipur', state: 'Rajasthan' },
+        { area: 'Satellite', city: 'Ahmedabad', state: 'Gujarat' },
+        { area: 'Vesu', city: 'Surat', state: 'Gujarat' },
+        { area: 'Sector 17', city: 'Chandigarh', state: 'Chandigarh' },
+        { area: 'Vijay Nagar', city: 'Indore', state: 'Madhya Pradesh' },
+        { area: 'Kakkanad', city: 'Kochi', state: 'Kerala' },
+        { area: 'Porvorim', city: 'Panaji', state: 'Goa' }
+      ];
+
+      function getLocationDirectory() {
+        let adminLocs = [];
+        try {
+          const raw = localStorage.getItem('apna_ghar_locations');
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) {
+              adminLocs = parsed
+                .filter((item) => item && item.active !== false && (item.area || item.city || item.state))
+                .map((item) => ({
+                  area: (item.area || item.city || '').trim(),
+                  city: (item.city || '').trim(),
+                  state: (item.state || '').trim()
+                }));
+            }
+          }
+        } catch (err) {
+          // Ignore storage errors
+        }
+
+        const seen = new Set();
+        const merged = [];
+        [...adminLocs, ...DEFAULT_LOCATIONS].forEach((loc) => {
+          const key = `${loc.area.toLowerCase()}|${loc.city.toLowerCase()}|${loc.state.toLowerCase()}`;
+          if (!seen.has(key) && loc.area) {
+            seen.add(key);
+            merged.push(loc);
+          }
+        });
+        return merged;
+      }
+
+      const wrap = document.getElementById('listing-location-wrap');
+      const input = document.getElementById('listing-location-input');
+      const clearBtn = document.getElementById('listing-location-clear');
+      const chip = document.getElementById('listing-location-chip');
+      const chipText = document.getElementById('listing-location-chip-text');
+      const resultsBox = document.getElementById('listing-location-results');
+
+      if (!wrap || !input || !clearBtn || !chip || !chipText || !resultsBox) return;
+
+      function selectLocation(loc, isCustom) {
+        if (isCustom) {
+          input.value = loc.area;
+          chipText.textContent = `Custom Location • ${loc.area}`;
+        } else {
+          const parts = [loc.area, loc.city, loc.state].filter(Boolean);
+          input.value = parts.join(', ');
+          chipText.textContent = `${loc.area} • ${[loc.city, loc.state].filter(Boolean).join(', ')}`;
+        }
+        chip.hidden = false;
+        clearBtn.hidden = false;
+        resultsBox.hidden = true;
+      }
+
+      function renderLocationResults(query) {
+        const q = query.trim().toLowerCase();
+        const directory = getLocationDirectory();
+        const matches = q
+          ? directory.filter((loc) =>
+              `${loc.area} ${loc.city} ${loc.state}`.toLowerCase().includes(q)
+            )
+          : directory;
+
+        const topMatches = matches.slice(0, 5);
+        resultsBox.innerHTML = '';
+
+        topMatches.forEach((loc) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left hover:bg-light-surface-container-low active:bg-light-surface-container transition-colors';
+
+          const left = document.createElement('div');
+          left.className = 'flex items-center gap-2.5 min-w-0';
+
+          const icon = document.createElement('span');
+          icon.className = 'material-symbols-outlined text-title-md text-light-primary shrink-0';
+          icon.setAttribute('aria-hidden', 'true');
+          icon.textContent = 'location_on';
+
+          const textWrap = document.createElement('div');
+          textWrap.className = 'min-w-0';
+
+          const title = document.createElement('p');
+          title.className = 'font-title text-label-lg text-light-on-surface truncate';
+          title.textContent = loc.area;
+
+          const sub = document.createElement('p');
+          sub.className = 'font-body text-body-sm text-light-on-surface-variant truncate';
+          sub.textContent = [loc.city, loc.state].filter(Boolean).join(', ');
+
+          textWrap.appendChild(title);
+          textWrap.appendChild(sub);
+          left.appendChild(icon);
+          left.appendChild(textWrap);
+
+          const badge = document.createElement('span');
+          badge.className = 'px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0';
+          badge.textContent = loc.state || loc.city;
+
+          btn.appendChild(left);
+          btn.appendChild(badge);
+          btn.addEventListener('click', () => selectLocation(loc, false));
+          resultsBox.appendChild(btn);
+        });
+
+        if (topMatches.length === 0 && q.length > 0) {
+          const customBtn = document.createElement('button');
+          customBtn.type = 'button';
+          customBtn.className = 'w-full px-3.5 py-2.5 flex items-center gap-2.5 text-left hover:bg-light-surface-container-low transition-colors';
+          customBtn.innerHTML = `<span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">add_location_alt</span><span class="font-label text-label-md text-light-on-surface truncate">Use "${query.trim()}" as location</span>`;
+          customBtn.addEventListener('click', () => selectLocation({ area: query.trim() }, true));
+          resultsBox.appendChild(customBtn);
+        }
+
+        resultsBox.hidden = resultsBox.children.length === 0;
+      }
+
+      input.addEventListener('focus', () => {
+        renderLocationResults(input.value);
+      });
+
+      input.addEventListener('input', () => {
+        const val = input.value;
+        clearBtn.hidden = val.trim().length === 0;
+        if (val.trim().length === 0) {
+          chip.hidden = true;
+        }
+        renderLocationResults(val);
+      });
+
+      clearBtn.addEventListener('click', () => {
+        input.value = '';
+        clearBtn.hidden = true;
+        chip.hidden = true;
+        resultsBox.hidden = true;
+        input.focus();
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!wrap.contains(e.target)) {
+          resultsBox.hidden = true;
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

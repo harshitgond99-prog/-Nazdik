@@ -1,0 +1,662 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Map Search &amp; Filters — Vastu &amp; Co.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1767cbc7246c49a3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F59E0B',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'light-primary': '#111315',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#272A2E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#3B5BDB',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE7FF',
+        'light-on-secondary-container': '#111315',
+        'light-tertiary': '#005C7A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E1F3FF',
+        'light-on-tertiary-container': '#003547',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F8F9FB',
+        'light-on-background': '#111315',
+        'light-surface': '#F8F9FB',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F6',
+        'light-surface-container': '#ECEEF2',
+        'light-surface-container-high': '#E5E7EB',
+        'light-surface-container-highest': '#D1D5DB',
+        'light-on-surface': '#111315',
+        'light-surface-variant': '#F3EFEA',
+        'light-on-surface-variant': '#525866',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#111315',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#DCE7FF',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#111315',
+        'dark-primary-container': '#272A2E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#93C5FD',
+        'dark-on-secondary': '#111315',
+        'dark-secondary-container': '#1E3A8A',
+        'dark-on-secondary-container': '#DCE7FF',
+        'dark-tertiary': '#7DD1FA',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#005C7A',
+        'dark-on-tertiary-container': '#E1F3FF',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0F1115',
+        'dark-on-background': '#F8F9FB',
+        'dark-surface': '#0F1115',
+        'dark-surface-dim': '#0F1115',
+        'dark-surface-bright': '#272A2E',
+        'dark-surface-container-lowest': '#16181D',
+        'dark-surface-container-low': '#1E2026',
+        'dark-surface-container': '#252830',
+        'dark-surface-container-high': '#2E323B',
+        'dark-surface-container-highest': '#3A3F4B',
+        'dark-on-surface': '#F8F9FB',
+        'dark-surface-variant': '#252830',
+        'dark-on-surface-variant': '#9CA3AF',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#2E323B',
+        'dark-inverse-surface': '#F8F9FB',
+        'dark-inverse-on-surface': '#111315',
+        'dark-inverse-primary': '#111315',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script data-stitch-original-src="ef753ae7c0357b3e===../../properties-data.js">// Shared State-Wise 105+ Properties Dataset for Apna Ghar
+(function (global) {
+  const STATE_SEEDS = [
+    {
+      state: 'Delhi NCR',
+      city: 'New Delhi',
+      areas: ['Vasant Vihar', 'Hauz Khas', 'Greater Kailash II', 'Defence Colony', 'Dwarka Sec 12', 'Saket', 'Chanakyapuri']
+    },
+    {
+      state: 'Maharashtra',
+      city: 'Mumbai & Pune',
+      areas: ['Bandra West, Mumbai', 'Powai, Mumbai', 'Andheri West, Mumbai', 'Worli Sea Face, Mumbai', 'Koregaon Park, Pune', 'Baner, Pune', 'Kalyani Nagar, Pune']
+    },
+    {
+      state: 'Haryana',
+      city: 'Gurugram',
+      areas: ['DLF Phase 4', 'Golf Course Road', 'Sohna Road', 'Sector 42', 'Nirvana Country', 'Palam Vihar', 'Sector 56']
+    },
+    {
+      state: 'Karnataka',
+      city: 'Bengaluru',
+      areas: ['Indiranagar', 'Koramangala', 'Whitefield', 'Jayanagar', 'Sadashivanagar', 'HSR Layout', 'Hebbal']
+    },
+    {
+      state: 'Telangana',
+      city: 'Hyderabad',
+      areas: ['Jubilee Hills', 'Banjara Hills', 'Gachibowli', 'Kondapur', 'Madhapur', 'Kokapet', 'Manikonda']
+    },
+    {
+      state: 'Uttar Pradesh',
+      city: 'Noida & Lucknow',
+      areas: ['Sector 150, Noida', 'Sector 62, Noida', 'Gomti Nagar, Lucknow', 'Hazratganj, Lucknow', 'Indirapuram, Ghaziabad', 'Vaishali, Ghaziabad', 'Greater Noida West']
+    },
+    {
+      state: 'Rajasthan',
+      city: 'Jaipur & Udaipur',
+      areas: ['Vaishali Nagar, Jaipur', 'Malviya Nagar, Jaipur', 'C-Scheme, Jaipur', 'Mansarovar, Jaipur', 'Fateh Sagar, Udaipur', 'Jagatpura, Jaipur', 'Bani Park, Jaipur']
+    },
+    {
+      state: 'Gujarat',
+      city: 'Ahmedabad & Surat',
+      areas: ['Satellite, Ahmedabad', 'SG Highway, Ahmedabad', 'Bopal, Ahmedabad', 'Prahlad Nagar, Ahmedabad', 'Vesu, Surat', 'Piplod, Surat', 'Alkapuri, Vadodara']
+    },
+    {
+      state: 'Tamil Nadu',
+      city: 'Chennai',
+      areas: ['Adyar', 'Anna Nagar', 'Besant Nagar', 'Boat Club Road', 'Velachery', 'OMR Sholinganallur', 'T. Nagar']
+    },
+    {
+      state: 'West Bengal',
+      city: 'Kolkata',
+      areas: ['Salt Lake Sector V', 'New Town', 'Ballygunge', 'Alipore', 'Park Street', 'Rajarhat', 'Tollygunge']
+    },
+    {
+      state: 'Goa',
+      city: 'North & South Goa',
+      areas: ['Porvorim', 'Assagao', 'Candolim', 'Anjuna', 'Dona Paula', 'Panaji', 'Colva']
+    },
+    {
+      state: 'Kerala',
+      city: 'Kochi & Trivandrum',
+      areas: ['Kakkanad, Kochi', 'Marine Drive, Kochi', 'Edappally, Kochi', 'Panampilly Nagar, Kochi', 'Kowdiar, Trivandrum', 'Kazhakootam, Trivandrum', 'Vyttila, Kochi']
+    },
+    {
+      state: 'Punjab',
+      city: 'Mohali & Ludhiana',
+      areas: ['Sector 70, Mohali', 'Aerocity, Mohali', 'Sarabha Nagar, Ludhiana', 'Model Town, Ludhiana', 'Ranjit Avenue, Amritsar', 'Zirakpur', 'Kharar']
+    },
+    {
+      state: 'Madhya Pradesh',
+      city: 'Indore & Bhopal',
+      areas: ['Vijay Nagar, Indore', 'Super Corridor, Indore', 'AB Road, Indore', 'Arera Colony, Bhopal', 'Kolar Road, Bhopal', 'Palasia, Indore', 'Rau, Indore']
+    },
+    {
+      state: 'Chandigarh',
+      city: 'Chandigarh',
+      areas: ['Sector 17', 'Sector 9', 'Sector 8', 'Sector 22', 'Sector 35', 'Sector 44', 'Manimajra']
+    }
+  ];
+
+  const CATEGORIES = ['Villa', 'Apartment', 'House', 'Bungalow', 'Farmhouse'];
+  const TITLE_PREFIXES = ['Saffron', 'Aravalli', 'Veranda', 'Emerald', 'Lotus', 'Royal', 'Skyline', 'Vastu', 'Serene', 'Palm'];
+  const TITLE_SUFFIXES = ['Courtyard Villa', '3BHK Residence', 'Sky Penthouse', 'Garden Bungalow', 'Estate Farmhouse', 'Heritage Home', 'Terrace Suites'];
+  const IMAGES = [
+    '../../images/prop_terracotta_villa.jpg',
+    '../../images/prop_modern_living.jpg',
+    '../../images/prop_penthouse_terrace.jpg'
+  ];
+  const BUY_PRICES = ['₹92 L', '₹1.25 Cr', '₹1.60 Cr', '₹2.15 Cr', '₹2.80 Cr', '₹3.40 Cr', '₹4.75 Cr'];
+  const RENT_PRICES = ['₹28,000/mo', '₹36,000/mo', '₹45,000/mo', '₹58,000/mo', '₹62,000/mo', '₹75,000/mo', '₹92,000/mo'];
+  const BEDS = ['2 Bed', '3 Bed', '3 Bed', '4 Bed', '5 Bed', '3 Bed', '4 Bed'];
+  const SQFTS = ['1,350 sq.ft', '1,820 sq.ft', '2,150 sq.ft', '2,600 sq.ft', '3,400 sq.ft', '1,980 sq.ft', '4,200 sq.ft'];
+
+  const list = [];
+  let idCounter = 101;
+
+  STATE_SEEDS.forEach((seed, sIdx) => {
+    seed.areas.forEach((areaRaw, aIdx) => {
+      const isRent = aIdx % 3 === 2;
+      const isNew = aIdx % 4 === 1;
+      const cat = CATEGORIES[(sIdx + aIdx) % CATEGORIES.length];
+      const prefix = TITLE_PREFIXES[(sIdx * 3 + aIdx) % TITLE_PREFIXES.length];
+      const suffix = TITLE_SUFFIXES[(sIdx + aIdx * 2) % TITLE_SUFFIXES.length];
+      const areaParts = areaRaw.split(',').map((x) => x.trim());
+      const area = areaParts[0];
+      const city = areaParts[1] || seed.city;
+
+      list.push({
+        id: idCounter++,
+        title: `${prefix} ${suffix}`,
+        state: seed.state,
+        city: city,
+        area: area,
+        loc: `${area}, ${city}, ${seed.state}`,
+        price: isRent ? RENT_PRICES[(sIdx + aIdx) % RENT_PRICES.length] : BUY_PRICES[(sIdx + aIdx) % BUY_PRICES.length],
+        mode: isRent ? 'rent' : (isNew ? 'new' : 'buy'),
+        category: cat,
+        beds: BEDS[aIdx % BEDS.length],
+        sqft: SQFTS[aIdx % SQFTS.length],
+        img: IMAGES[(sIdx + aIdx) % IMAGES.length],
+        status: (sIdx + aIdx) % 15 === 0 ? 'Pending' : 'Approved',
+        rera: true,
+        owner: aIdx % 2 === 0 ? 'Rohan Malhotra' : 'Ananya Sharma'
+      });
+    });
+  });
+
+  global.APNA_GHAR_STATES = STATE_SEEDS.map((s) => s.state);
+  global.APNA_GHAR_DEFAULT_PROPERTIES = list;
+
+  // Seed localStorage if empty or fewer than 100 properties
+  try {
+    const raw = global.localStorage && global.localStorage.getItem('apna_ghar_properties');
+    let existing = [];
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) existing = parsed;
+    }
+    if (existing.length < 100) {
+      const existingIds = new Set(existing.map((p) => String(p.id)));
+      const merged = [...existing, ...list.filter((p) => !existingIds.has(String(p.id)))];
+      global.localStorage.setItem('apna_ghar_properties', JSON.stringify(merged));
+    }
+  } catch (e) {}
+})(window);
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes animFadeDown {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes animFadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes animPinPop {
+      0% { opacity: 0; transform: scale(0.6) translateY(8px); }
+      70% { opacity: 1; transform: scale(1.08) translateY(-2px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .anim-header { animation: animFadeDown 340ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .anim-up-1 { animation: animFadeUp 360ms 60ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .anim-up-2 { animation: animFadeUp 380ms 130ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .map-pin { animation: animPinPop 420ms 140ms cubic-bezier(0.22, 1, 0.36, 1) both; transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease; }
+    .map-pin:nth-of-type(2) { animation-delay: 200ms; }
+    .map-pin:nth-of-type(3) { animation-delay: 260ms; }
+    .map-pin:active { transform: scale(0.92); }
+    @media (prefers-reduced-motion: reduce) {
+      .anim-header, .anim-up-1, .anim-up-2, .map-pin { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    /* Tactile Matte & Soft Ambient Elevation */
+    button[class~="bg-light-secondary"], a[class~="bg-light-secondary"],
+    button[class~="bg-light-primary"], a[class~="bg-light-primary"] {
+      box-shadow: 0 2px 6px rgba(17,19,21,0.10), 0 6px 14px -4px rgba(59,91,219,0.22);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease, opacity 140ms ease;
+    }
+    button[class~="bg-light-secondary-container"], a[class~="bg-light-secondary-container"] {
+      box-shadow: inset 0 0 0 1px rgba(59,91,219,0.12), 0 1px 2px rgba(15,23,42,0.04);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease;
+    }
+    button[class~="bg-light-surface-container-lowest"], a[class~="bg-light-surface-container-lowest"],
+    button[class~="bg-light-surface-container-low"], a[class~="bg-light-surface-container-low"],
+    button[class~="bg-white"], a[class~="bg-white"] {
+      box-shadow: 0 1px 3px rgba(15,23,42,0.06), 0 1px 2px rgba(15,23,42,0.04);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease, background-color 140ms ease;
+    }
+    span[class*="justify-center"][class*="shrink-0"]:not([class*="px-"]):has(> .material-symbols-outlined),
+    div[class*="justify-center"][class*="shrink-0"]:not([class*="px-"]):has(> .material-symbols-outlined) {
+      box-shadow: inset 0 0 0 1px rgba(15,23,42,0.05), 0 1px 2px rgba(15,23,42,0.04);
+    }
+</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface-container-lowest flex flex-col relative">
+
+    <!-- Edge-to-Edge Dark Obsidian Architectural Map Hero -->
+    <section class="relative w-full h-[390px] overflow-hidden bg-light-primary shrink-0" aria-label="Interactive property map">
+      <!-- Dark-Mode Architectural Neighborhood Map SVG -->
+      <svg viewBox="0 0 390 390" class="w-full h-full object-cover" aria-hidden="true">
+        <defs>
+          <pattern id="map-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+            <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FFFFFF" stroke-width="0.4" opacity="0.06"></path>
+          </pattern>
+        </defs>
+        <rect width="390" height="390" fill="#111315"></rect>
+        <rect width="390" height="390" fill="url(#map-grid-dark)"></rect>
+
+        <!-- City Blocks & Parks -->
+        <rect x="16" y="92" width="96" height="68" rx="12" fill="#1A1D22"></rect>
+        <rect x="130" y="96" width="110" height="62" rx="12" fill="#1A1D22"></rect>
+        <rect x="258" y="88" width="114" height="72" rx="12" fill="#162235"></rect>
+        <rect x="20" y="180" width="88" height="88" rx="12" fill="#132A1C"></rect>
+        <rect x="124" y="182" width="116" height="82" rx="12" fill="#1A1D22"></rect>
+        <rect x="260" y="178" width="110" height="90" rx="12" fill="#1A1D22"></rect>
+        <rect x="16" y="286" width="122" height="78" rx="12" fill="#1A1D22"></rect>
+        <rect x="154" y="284" width="96" height="80" rx="12" fill="#162235"></rect>
+        <rect x="268" y="286" width="104" height="78" rx="12" fill="#132A1C"></rect>
+
+        <!-- Arterial Roads -->
+        <path d="M -10 168 Q 180 158 400 170" stroke="#262B33" stroke-width="11" fill="none"></path>
+        <path d="M -10 276 Q 190 282 400 268" stroke="#262B33" stroke-width="9" fill="none"></path>
+        <path d="M 116 -10 Q 124 190 142 400" stroke="#262B33" stroke-width="11" fill="none"></path>
+        <path d="M 250 -10 Q 244 195 262 400" stroke="#262B33" stroke-width="9" fill="none"></path>
+
+        <!-- Active Search Radar Ring -->
+        <circle cx="145" cy="180" r="88" fill="#166534" fill-opacity="0.12" stroke="#22C55E" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"></circle>
+
+        <!-- Glowing Emerald Metro Line -->
+        <path d="M -10 220 C 110 218, 220 202, 400 198" stroke="#22C55E" stroke-width="2.5" stroke-dasharray="5 4" fill="none" opacity="0.75"></path>
+        <circle cx="124" cy="212" r="5" fill="#111315" stroke="#22C55E" stroke-width="2.5"></circle>
+        <circle cx="251" cy="202" r="5" fill="#111315" stroke="#22C55E" stroke-width="2.5"></circle>
+
+        <!-- Subtle Locality Labels -->
+        <text x="64" y="228" text-anchor="middle" fill="#86EFAC" font-size="9" font-weight="600" font-family="DM Sans, sans-serif" opacity="0.85">Central Park</text>
+        <text x="315" y="126" text-anchor="middle" fill="#93C5FD" font-size="9" font-weight="600" font-family="DM Sans, sans-serif" opacity="0.85">Vasant Vihar</text>
+        <text x="184" y="161" text-anchor="middle" fill="#94A3B8" font-size="8" font-weight="500" font-family="DM Sans, sans-serif">Outer Ring Rd</text>
+      </svg>
+
+      <!-- Floating Top Dark Glass Search & Filter Bar -->
+      <header class="anim-header absolute top-3 inset-x-3 z-20 flex flex-col gap-2">
+        <div class="flex items-center gap-2">
+          <div class="flex-1 bg-white/10 backdrop-blur-md rounded-2xl border border-white/15 shadow-lg pl-3.5 pr-2 py-2 flex items-center gap-2 focus-within:ring-2 focus-within:ring-emerald-500">
+            <span class="material-symbols-outlined text-title-md text-emerald-400 shrink-0" aria-hidden="true">search</span>
+            <label for="map-search-input" class="sr-only">Search area</label>
+            <input id="map-search-input" type="search" value="DLF Phase 4 &amp; Vasant Vihar" placeholder="Search locality, metro..." class="flex-1 min-w-0 py-0.5 px-0 bg-transparent text-white placeholder:text-white/60 border-0 text-body-md focus:ring-0">
+          </div>
+          <button id="open-filters-btn" type="button" aria-label="Open smart filters" class="h-11 px-3.5 rounded-2xl bg-emerald-700 text-white shadow-lg border border-emerald-500/30 inline-flex items-center gap-1.5 font-label text-label-md active:scale-95 transition-transform shrink-0">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">tune</span>
+            <span>3</span>
+          </button>
+        </div>
+
+        <!-- Floating Active Filter Chips -->
+        <div class="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+          <span class="shrink-0 inline-flex items-center gap-1 pl-2.5 pr-1.5 py-1 rounded-full bg-emerald-700 text-white shadow-sm font-label text-label-sm">
+            <span>3 BHK+</span>
+            <button type="button" aria-label="Remove 3 BHK" class="dismiss-chip w-4 h-4 rounded-full flex items-center justify-center hover:bg-white/20"><span class="material-symbols-outlined text-[13px]" aria-hidden="true">close</span></button>
+          </span>
+          <span class="shrink-0 inline-flex items-center gap-1 pl-2.5 pr-1.5 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-white shadow-sm font-label text-label-sm">
+            <span>₹1.5–3.5 Cr</span>
+            <button type="button" aria-label="Remove budget" class="dismiss-chip w-4 h-4 rounded-full flex items-center justify-center hover:bg-white/20"><span class="material-symbols-outlined text-[13px]" aria-hidden="true">close</span></button>
+          </span>
+          <span class="shrink-0 inline-flex items-center gap-1 pl-2.5 pr-1.5 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-white shadow-sm font-label text-label-sm">
+            <span>Metro &lt;1 km</span>
+            <button type="button" aria-label="Remove metro" class="dismiss-chip w-4 h-4 rounded-full flex items-center justify-center hover:bg-white/20"><span class="material-symbols-outlined text-[13px]" aria-hidden="true">close</span></button>
+          </span>
+        </div>
+      </header>
+
+      <!-- Floating Map Controls (Zoom & Recenter) -->
+      <div class="absolute right-3 bottom-10 z-20 flex flex-col gap-2">
+        <div class="bg-white/10 backdrop-blur-md rounded-2xl border border-white/15 shadow-lg flex flex-col overflow-hidden">
+          <button type="button" aria-label="Zoom in" class="w-9 h-9 flex items-center justify-center text-white hover:bg-white/15 border-b border-white/10">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          </button>
+          <button type="button" aria-label="Zoom out" class="w-9 h-9 flex items-center justify-center text-white hover:bg-white/15">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+          </button>
+        </div>
+        <button type="button" aria-label="My location" class="w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/15 shadow-lg flex items-center justify-center text-emerald-400 hover:bg-white/15">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">my_location</span>
+        </button>
+      </div>
+
+      <!-- Luminous Interactive Map Price Pins -->
+      <button type="button" data-pin="0" class="map-pin absolute top-[128px] left-[72px] z-10 px-3 py-1.5 rounded-full bg-white text-light-primary shadow-lg ring-4 ring-emerald-500/35 font-mono text-mono-sm font-bold tabular-nums">₹3.40 Cr</button>
+      <button type="button" data-pin="1" class="map-pin absolute top-[196px] right-[92px] z-10 px-3 py-1.5 rounded-full bg-light-primary-container text-white border border-white/20 shadow-md font-mono text-mono-sm font-semibold tabular-nums">₹2.15 Cr</button>
+      <button type="button" data-pin="2" class="map-pin absolute bottom-[64px] left-[144px] z-10 px-3 py-1.5 rounded-full bg-light-primary-container text-white border border-white/20 shadow-md font-mono text-mono-sm font-semibold tabular-nums">₹62k/mo</button>
+    </section>
+
+    <!-- Overlapping Elevated Bottom-Sheet Content -->
+    <main class="flex-1 -mt-6 relative z-20 rounded-t-3xl bg-light-surface border-t border-light-outline-variant/60 shadow-lg px-page-margin pt-3 pb-28 flex flex-col gap-5">
+      <!-- Sheet Handle -->
+      <div class="w-10 h-1 rounded-full bg-light-outline-variant mx-auto"></div>
+
+      <!-- Collapsible Filters Panel -->
+      <section id="filters-panel" hidden class="p-4 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/80 shadow-sm flex flex-col gap-3" aria-label="Smart filters">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface">Smart Filters</h2>
+          <button type="button" id="close-filters-btn" class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-label text-label-sm font-semibold">Done</button>
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <button type="button" class="py-2 rounded-xl bg-light-primary text-white font-label text-label-sm">All Types</button>
+          <button type="button" class="py-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">Apartment</button>
+          <button type="button" class="py-2 rounded-xl bg-light-surface-container-low text-light-on-surface font-label text-label-sm">Villa / Plot</button>
+        </div>
+      </section>
+
+      <!-- Full-Bleed Immersive Spotlight Card -->
+      <article class="anim-up-2 bg-light-surface-container-lowest rounded-3xl border border-light-outline-variant/80 shadow-md overflow-hidden flex flex-col">
+        <a href="../property-detail/PropertyDetail.html" class="group relative block h-44 bg-light-surface-container-low overflow-hidden">
+          <img id="pin-img" src="https://lh3.googleusercontent.com/aida/ALJJyrC4ugeYSaUkE5__8DktHOmOViTnYTRSS95y7xUUwndhJUGVTtTbnhL8vsbIzHGr0L9fuglz_Z1Gv3v6xfUmXltNNzSYtT5REljwx5zjYcOzCzSn6WGyH_ZyG1gfTgG7xWsQXhpob3ALPL9aK2cDrgNyrdvFP5jQgIgbdEH8soD-bxZaFrPVjlklxO3-O3u6v27q6JxM7tpDvx0zGOhXhS79pQ_tqCp1d9pQS2Vu9OqFkH_guCTUzfndVrLxdNiZNg" alt="Selected property" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="3df1f9d84afa1f73===../../images/prop_terracotta_villa.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/10 pointer-events-none"></div>
+          <div class="absolute top-3 inset-x-3 flex items-center justify-between gap-2">
+            <span id="pin-badge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-700 text-white font-label text-[11px] font-semibold shadow-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-white" aria-hidden="true"></span>
+              <span>Prime Buy</span>
+            </span>
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md text-white font-mono text-[11px] font-semibold">
+              <span class="material-symbols-outlined text-[13px] text-amber-400" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span>4.9</span>
+            </span>
+          </div>
+          <div class="absolute bottom-3 inset-x-3.5 flex items-end justify-between gap-3">
+            <div class="min-w-0">
+              <h2 id="pin-title" class="font-title text-title-lg font-bold text-white truncate">Saffron Courtyard Villa</h2>
+              <div class="flex items-center gap-1 text-white/85">
+                <span class="material-symbols-outlined text-[14px] shrink-0" aria-hidden="true">location_on</span>
+                <p id="pin-loc" class="font-body text-body-sm truncate">Vasant Vihar • 5 Bed • 400 m²</p>
+              </div>
+            </div>
+            <span id="pin-price" class="font-mono text-title-md font-bold text-white tabular-nums shrink-0 bg-white/15 backdrop-blur-md px-2.5 py-1 rounded-xl border border-white/20">₹3.40 Cr</span>
+          </div>
+        </a>
+
+        <div class="p-3 grid grid-cols-2 gap-2">
+          <a href="../property-detail/PropertyDetail.html#tour" class="py-2 text-center rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-sm font-semibold hover:bg-light-surface-container transition-colors flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+            <span>Book Tour</span>
+          </a>
+          <a href="../property-detail/PropertyDetail.html" class="py-2 text-center rounded-full bg-light-primary text-white font-label text-label-sm font-semibold shadow-sm flex items-center justify-center gap-1.5">
+            <span>View Details</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- State-Wise Properties List (1-Column Editorial Cards) -->
+      <section id="map-state-directory" class="flex flex-col gap-3" aria-label="State-wise properties">
+        <div class="flex items-end justify-between gap-2">
+          <div>
+            <h2 class="font-headline text-title-md font-bold text-light-on-surface">Browse by State</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Verified homes across India</p>
+          </div>
+          <span id="map-state-count" class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200/80 font-mono text-mono-sm font-semibold tabular-nums shrink-0">105 Homes</span>
+        </div>
+        <div id="map-state-pills" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+        <div id="map-state-list" class="flex flex-col gap-2.5"></div>
+        <button type="button" id="map-load-more-btn" class="w-full py-2.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md font-semibold shadow-sm hover:bg-light-surface-container-low transition-colors flex items-center justify-center gap-1.5" hidden>Show More</button>
+      </section>
+    </main>
+
+    <nav id="bottom-pill-nav" aria-label="Primary navigation" class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[358px] max-w-[calc(100%-32px)] h-[62px] rounded-full bg-light-primary px-2 flex items-center justify-between gap-1 shadow-lg border border-white/10 z-30 select-none">
+      <a href="../home-discovery/HomeDiscovery.html" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Home</span>
+      </a>
+      <a href="../map-search/MapSearch.html" aria-current="page" class="h-11 px-3.5 rounded-full bg-white text-light-primary flex items-center justify-center gap-1.5 shadow-sm shrink-0">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">explore</span>
+        <span class="font-label text-[12px] font-bold leading-none tracking-tight">Explore</span>
+      </a>
+      <a href="../agent-dashboard/AgentDashboard.html#panel-post" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_circle</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Listing</span>
+      </a>
+      <a href="../saved-properties/SavedProperties.html" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Saved</span>
+      </a>
+      <a href="../profile-settings/ProfileSettings.html" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script data-stitch-original-script="3df1f9d84afa1f73===../../images/prop_terracotta_villa.jpg|||6fbaf5430aae46af===../../images/prop_modern_living.jpg|||c39e94771c166e16===../../images/prop_penthouse_terrace.jpg|||3df1f9d84afa1f73===../../images/prop_terracotta_villa.jpg">
+    const pinItems = [
+      { price: '₹3.40 Cr', badge: 'Prime Buy', title: 'Saffron Courtyard Villa', loc: 'Vasant Vihar • 5 Bed • 400 m²', img: 'https://lh3.googleusercontent.com/aida/ALJJyrC4ugeYSaUkE5__8DktHOmOViTnYTRSS95y7xUUwndhJUGVTtTbnhL8vsbIzHGr0L9fuglz_Z1Gv3v6xfUmXltNNzSYtT5REljwx5zjYcOzCzSn6WGyH_ZyG1gfTgG7xWsQXhpob3ALPL9aK2cDrgNyrdvFP5jQgIgbdEH8soD-bxZaFrPVjlklxO3-O3u6v27q6JxM7tpDvx0zGOhXhS79pQ_tqCp1d9pQS2Vu9OqFkH_guCTUzfndVrLxdNiZNg' },
+      { price: '₹2.15 Cr', badge: 'Ready to Move', title: 'Aravalli Crest 3BHK', loc: 'Sector 42, GGN • 3 Bed • 1,980 sq.ft.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDsx3-qlMQGCfE6syEZC_0uxq4THHGJyGjDfn1jeO_ucLWwL8b4gZ2rMKo_-9U2dEHLYrpg28ixsZzI-0AdRklVP1eTYHCF5FFKDyNm4rJjCv9Vs_akuX_hGiXf_Q27G-L8J65EXxtluzoXYk3DP_GYJ9EzdSrsA0qw_Nim5weKHKI2DjWVhza9SXhKLDs_qy4cBcv92uENyc6gaKmNoWX7TaNmWFJyIcg_S77uJqj0V2vl6MyLszaqUEeEAQ' },
+      { price: '₹62,000/mo', badge: 'Prime Rent', title: 'Veranda Sky Loft', loc: 'DLF Phase 4 • 3 Bed • 2,100 sq.ft.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCJJzCUGAUYsfA3o2VXPo9iCaCzkJH2wVDl7ibRZScS-XejMBLPEgEjbUPyarHavYVqEUm9R1RpAHHjzlzdoEKB4aPDFpQ0EaD7y0noKLkIw_jNf2tvpyt-rUMAUb1ISyTknJQu9UYS1-S16StDYaKGlmSjJOIeiQhvCWdxLYvZZVOiO1Z-6Nu3WWALZaiosLycSvAHeZUSB0mdw-2GBoVDXRWFMwnMdkEGLyceX8VvhOiXVwAAu577-NX2tbKcj1g' }
+    ];
+    document.querySelectorAll('.map-pin').forEach((pin) => {
+      pin.addEventListener('click', () => {
+        document.querySelectorAll('.map-pin').forEach((p) => {
+          p.classList.remove('bg-white', 'text-light-primary', 'ring-4', 'ring-emerald-500/35', 'shadow-lg', 'font-bold');
+          p.classList.add('bg-light-primary-container', 'text-white', 'border', 'border-white/20', 'shadow-md', 'font-semibold');
+        });
+        pin.classList.add('bg-white', 'text-light-primary', 'ring-4', 'ring-emerald-500/35', 'shadow-lg', 'font-bold');
+        pin.classList.remove('bg-light-primary-container', 'text-white', 'border', 'border-white/20', 'shadow-md', 'font-semibold');
+        const item = pinItems[Number(pin.dataset.pin)];
+        if (item) {
+          document.getElementById('pin-price').textContent = item.price;
+          document.getElementById('pin-badge').textContent = item.badge;
+          document.getElementById('pin-title').textContent = item.title;
+          document.getElementById('pin-loc').textContent = item.loc;
+          document.getElementById('pin-img').src = item.img;
+        }
+      });
+    });
+    document.querySelectorAll('.dismiss-chip').forEach((btn) => {
+      btn.addEventListener('click', () => btn.closest('span').remove());
+    });
+    const panel = document.getElementById('filters-panel');
+    document.getElementById('open-filters-btn').addEventListener('click', () => { panel.hidden = !panel.hidden; });
+    document.getElementById('close-filters-btn').addEventListener('click', () => { panel.hidden = true; });
+
+    (function initMapStateProperties() {
+      const pillsEl = document.getElementById('map-state-pills');
+      const listEl = document.getElementById('map-state-list');
+      const countEl = document.getElementById('map-state-count');
+      const loadMoreBtn = document.getElementById('map-load-more-btn');
+      const searchInput = document.getElementById('map-search-input');
+      if (!pillsEl || !listEl || !countEl || !loadMoreBtn) return;
+
+      let activeState = 'All States';
+      let limit = 4;
+
+      function getProps() {
+        try {
+          const raw = localStorage.getItem('apna_ghar_properties');
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed) && parsed.length) return parsed;
+          }
+        } catch (e) {}
+        return Array.isArray(window.APNA_GHAR_DEFAULT_PROPERTIES) ? window.APNA_GHAR_DEFAULT_PROPERTIES : [];
+      }
+
+      function renderPills() {
+        const states = ['All States', ...(Array.isArray(window.APNA_GHAR_STATES) ? window.APNA_GHAR_STATES : [])];
+        pillsEl.innerHTML = states.map((st) => {
+          const on = st === activeState;
+          return `<button type="button" data-map-state="${st}" class="shrink-0 px-3.5 py-1.5 rounded-full font-label text-label-sm font-semibold transition-colors ${on ? 'bg-light-primary text-white shadow-sm' : 'bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface'}">${st}</button>`;
+        }).join('');
+        pillsEl.querySelectorAll('[data-map-state]').forEach((b) => {
+          b.addEventListener('click', () => {
+            activeState = b.dataset.mapState || 'All States';
+            limit = 4;
+            renderPills();
+            renderList();
+          });
+        });
+      }
+
+      function renderList() {
+        const all = getProps();
+        const rawQ = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+        const q = rawQ === 'dlf phase 4 & vasant vihar' ? '' : rawQ;
+        const filtered = all.filter((p) => {
+          const stOk = activeState === 'All States' || p.state === activeState;
+          const qOk = !q || `${p.title} ${p.loc || ''} ${p.state || ''} ${p.city || ''}`.toLowerCase().includes(q);
+          return stOk && qOk;
+        });
+        countEl.textContent = `${filtered.length} Homes`;
+        const slice = filtered.slice(0, limit);
+        listEl.innerHTML = slice.map((p) => {
+          const stateLabel = p.state || p.city || (p.loc ? p.loc.split(',').pop().trim() : 'Delhi NCR');
+          return `
+          <a href="../property-detail/PropertyDetail.html?prop=${encodeURIComponent(p.id)}" class="group rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/70 shadow-sm hover:shadow-md transition-all p-2.5 flex items-center gap-3">
+            <div class="relative w-24 h-24 shrink-0 rounded-xl bg-light-surface-container-low overflow-hidden">
+              <img src="${p.img || 'https://lh3.googleusercontent.com/aida/ALJJyrC4ugeYSaUkE5__8DktHOmOViTnYTRSS95y7xUUwndhJUGVTtTbnhL8vsbIzHGr0L9fuglz_Z1Gv3v6xfUmXltNNzSYtT5REljwx5zjYcOzCzSn6WGyH_ZyG1gfTgG7xWsQXhpob3ALPL9aK2cDrgNyrdvFP5jQgIgbdEH8soD-bxZaFrPVjlklxO3-O3u6v27q6JxM7tpDvx0zGOhXhS79pQ_tqCp1d9pQS2Vu9OqFkH_guCTUzfndVrLxdNiZNg'}" alt="${p.title}" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 font-label text-[10px] font-semibold truncate">${stateLabel}</span>
+                <span class="font-mono text-label-md font-bold text-light-primary tabular-nums shrink-0">${p.price}</span>
+              </div>
+              <h3 class="font-title text-title-sm font-bold text-light-on-surface truncate">${p.title}</h3>
+              <span class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface-variant truncate">
+                <span class="material-symbols-outlined text-[14px] shrink-0 text-emerald-700" aria-hidden="true">location_on</span>
+                <span class="truncate">${p.loc || p.city || stateLabel}</span>
+              </span>
+            </div>
+          </a>
+        `;
+        }).join('');
+        if (filtered.length > limit) {
+          loadMoreBtn.hidden = false;
+          loadMoreBtn.innerHTML = `<span>Show More (${filtered.length - limit} more)</span><span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>`;
+        } else {
+          loadMoreBtn.hidden = true;
+        }
+      }
+
+      loadMoreBtn.addEventListener('click', () => { limit += 4; renderList(); });
+      if (searchInput) {
+        searchInput.addEventListener('input', () => { limit = 4; renderList(); });
+      }
+      renderPills();
+      renderList();
+    })();
+  </script>
+
+
+</body></html>

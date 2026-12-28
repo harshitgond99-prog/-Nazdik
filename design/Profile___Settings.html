@@ -1,0 +1,1370 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile &amp; Settings — Vastu &amp; Co.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1767cbc7246c49a3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F59E0B',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'light-primary': '#111315',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#272A2E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#3B5BDB',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE7FF',
+        'light-on-secondary-container': '#111315',
+        'light-tertiary': '#005C7A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E1F3FF',
+        'light-on-tertiary-container': '#003547',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F8F9FB',
+        'light-on-background': '#111315',
+        'light-surface': '#F8F9FB',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F6',
+        'light-surface-container': '#ECEEF2',
+        'light-surface-container-high': '#E5E7EB',
+        'light-surface-container-highest': '#D1D5DB',
+        'light-on-surface': '#111315',
+        'light-surface-variant': '#F3EFEA',
+        'light-on-surface-variant': '#525866',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#111315',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#DCE7FF',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#111315',
+        'dark-primary-container': '#272A2E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#93C5FD',
+        'dark-on-secondary': '#111315',
+        'dark-secondary-container': '#1E3A8A',
+        'dark-on-secondary-container': '#DCE7FF',
+        'dark-tertiary': '#7DD1FA',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#005C7A',
+        'dark-on-tertiary-container': '#E1F3FF',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0F1115',
+        'dark-on-background': '#F8F9FB',
+        'dark-surface': '#0F1115',
+        'dark-surface-dim': '#0F1115',
+        'dark-surface-bright': '#272A2E',
+        'dark-surface-container-lowest': '#16181D',
+        'dark-surface-container-low': '#1E2026',
+        'dark-surface-container': '#252830',
+        'dark-surface-container-high': '#2E323B',
+        'dark-surface-container-highest': '#3A3F4B',
+        'dark-on-surface': '#F8F9FB',
+        'dark-surface-variant': '#252830',
+        'dark-on-surface-variant': '#9CA3AF',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#2E323B',
+        'dark-inverse-surface': '#F8F9FB',
+        'dark-inverse-on-surface': '#111315',
+        'dark-inverse-primary': '#111315',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes signout-pop {
+      0% { transform: scale(0.6); }
+      60% { transform: scale(1.16); }
+      100% { transform: scale(1); }
+    }
+    @keyframes signout-tick-draw {
+      0% { stroke-dashoffset: 28; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .animate-signout-pop { animation: signout-pop 0.38s cubic-bezier(0.34, 1.56, 0.64, 1) forwards; }
+    .animate-signout-tick { stroke-dasharray: 28; stroke-dashoffset: 28; animation: signout-tick-draw 0.32s 0.08s ease-out forwards; }
+    @keyframes animFadeDown {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes animFadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .anim-header { animation: animFadeDown 340ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .anim-up-1 { animation: animFadeUp 360ms 60ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .anim-up-2 { animation: animFadeUp 380ms 120ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim-header, .anim-up-1, .anim-up-2 { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    /* Tactile Matte & Soft Ambient Elevation */
+    button[class~="bg-light-secondary"], a[class~="bg-light-secondary"],
+    button[class~="bg-light-primary"], a[class~="bg-light-primary"] {
+      box-shadow: 0 2px 6px rgba(17,19,21,0.10), 0 6px 14px -4px rgba(59,91,219,0.22);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease, opacity 140ms ease;
+    }
+    button[class~="bg-light-secondary-container"], a[class~="bg-light-secondary-container"] {
+      box-shadow: inset 0 0 0 1px rgba(59,91,219,0.12), 0 1px 2px rgba(15,23,42,0.04);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease;
+    }
+    button[class~="bg-light-surface-container-lowest"], a[class~="bg-light-surface-container-lowest"],
+    button[class~="bg-light-surface-container-low"], a[class~="bg-light-surface-container-low"],
+    button[class~="bg-white"], a[class~="bg-white"] {
+      box-shadow: 0 1px 3px rgba(15,23,42,0.06), 0 1px 2px rgba(15,23,42,0.04);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease, background-color 140ms ease;
+    }
+    span[class*="justify-center"][class*="shrink-0"]:not([class*="px-"]):has(> .material-symbols-outlined),
+    div[class*="justify-center"][class*="shrink-0"]:not([class*="px-"]):has(> .material-symbols-outlined) {
+      box-shadow: inset 0 0 0 1px rgba(15,23,42,0.05), 0 1px 2px rgba(15,23,42,0.04);
+    }
+</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-state-change">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface dark:bg-dark-background flex flex-col relative">
+
+    <!-- Editorial Obsidian Header Band -->
+    <header class="anim-header relative overflow-hidden bg-light-primary dark:bg-dark-surface-container-lowest px-page-margin pt-4 pb-16 rounded-b-3xl flex items-center justify-between gap-2">
+      <div class="pointer-events-none absolute -top-12 -right-10 w-44 h-44 rounded-full bg-emerald-900/35 blur-2xl" aria-hidden="true"></div>
+      <div class="relative z-10 flex items-center gap-2.5">
+        <a href="../home-discovery/HomeDiscovery.html" aria-label="Back to Home" class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-white hover:bg-white/20 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 transition-all duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+        </a>
+        <h1 id="t-page-title" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-white">Profile</h1>
+      </div>
+      <button type="button" id="edit-profile-btn" aria-label="Edit Profile" class="relative z-10 inline-flex items-center gap-1.5 px-3 h-9 rounded-full bg-white/10 border border-white/15 text-white font-label text-label-sm hover:bg-white/20 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 transition-all duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+        <span>Edit</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 pb-28 flex flex-col gap-4">
+
+      <!-- Overlapping Floating Profile Identity Card -->
+      <section aria-label="User profile" class="anim-up-1 -mt-11 mx-page-margin p-4 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest rounded-3xl border border-light-outline-variant/60 dark:border-dark-outline-variant shadow-md flex flex-col gap-3.5 relative z-10">
+        <div class="flex items-center gap-3.5">
+          <div class="relative shrink-0">
+            <img id="profile-avatar" src="https://lh3.googleusercontent.com/aida/ALJJyrDVmpmy25lJY2BmAHP8p0tchlz1rayYAFc4MSLOm5JkqC2INpVx3G2Fu6U2_3Q-Kfa_Zu4oY6wMeVRUUYA9jWunxlkxU1qbWMaZn-Q7xyqulGEt-gtU7bh1lbnp4qQud7UsmAhTUIHonDDO0S0wkj5JJhaEuFhfFvgh9TQp5ahWIzHC9Ti2BJt8albTiYeKZ26GtlOM5ZFasUJMMawRGVfyMypaNQcxkwAJhz09cjsPq-784l0" alt="Rohan Malhotra" class="w-16 h-16 rounded-2xl object-cover ring-2 ring-light-outline-variant/60 dark:ring-dark-outline-variant shadow-sm" data-stitch-original-src="c278b4166a5e0d3c===../../images/agent_rohan.jpg">
+            <label for="dp-upload-input" id="change-dp-btn" title="Change Profile Photo" class="cursor-pointer absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-light-primary dark:bg-dark-primary border-2 border-light-surface-container-lowest dark:border-dark-surface-container-lowest shadow-sm flex items-center justify-center text-white hover:bg-light-primary-container active:scale-95 transition-all duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[13px]" aria-hidden="true">photo_camera</span>
+              <span id="change-dp-label" class="sr-only">Change Photo</span>
+            </label>
+            <input id="dp-upload-input" type="file" accept="image/*" class="sr-only">
+          </div>
+
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <div class="flex items-center gap-1.5">
+              <h2 id="profile-name" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface truncate">Rohan Malhotra</h2>
+              <span class="material-symbols-outlined text-body-md text-light-secondary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate">
+              <span class="font-mono text-mono-sm tabular-nums">+91 98765 43210</span> · <span id="profile-city">Delhi NCR, India</span>
+            </p>
+            <div class="flex items-center gap-1.5 pt-0.5">
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 font-label text-[11px] font-medium">
+                <span class="material-symbols-outlined text-[13px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">workspace_premium</span>
+                <span>RERA Pro Agent</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Edit Profile Drawer -->
+        <div id="edit-profile-form" class="w-full pt-3 border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-2.5 text-left" hidden>
+          <div class="flex flex-col gap-1">
+            <label for="input-name" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Full Name</label>
+            <input id="input-name" type="text" value="Rohan Malhotra" class="w-full px-3 py-2 rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface focus:ring-2 focus:ring-light-primary focus:border-light-primary">
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="input-city" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">City</label>
+            <input id="input-city" type="text" value="Delhi NCR, India" class="w-full px-3 py-2 rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface focus:ring-2 focus:ring-light-primary focus:border-light-primary">
+          </div>
+          <button type="button" id="save-profile-btn" class="self-end inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm shadow-sm hover:bg-light-primary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-all duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+            <span>Save Profile</span>
+          </button>
+        </div>
+
+        <!-- Divided Quick Stats Strip -->
+        <div class="w-full grid grid-cols-3 divide-x divide-light-outline-variant/60 dark:divide-dark-outline-variant pt-3 border-t border-light-outline-variant/50 dark:border-dark-outline-variant">
+          <div class="px-2 flex flex-col items-center text-center">
+            <span id="stat-listings-count" class="font-mono text-title-md font-semibold text-light-on-surface dark:text-dark-on-surface tabular-nums">2</span>
+            <span id="t-stat-listings" class="font-body text-[11px] text-light-on-surface-variant dark:text-dark-on-surface-variant">My Listings</span>
+          </div>
+          <a href="../saved-properties/SavedProperties.html" class="px-2 flex flex-col items-center text-center hover:opacity-80 transition-opacity">
+            <span class="font-mono text-title-md font-semibold text-light-on-surface dark:text-dark-on-surface tabular-nums">3</span>
+            <span id="t-stat-saved" class="font-body text-[11px] text-light-on-surface-variant dark:text-dark-on-surface-variant">Saved</span>
+          </a>
+          <div class="px-2 flex flex-col items-center text-center">
+            <span class="font-mono text-title-md font-semibold text-light-on-surface dark:text-dark-on-surface tabular-nums inline-flex items-center gap-0.5">4.9<span class="material-symbols-outlined text-[14px] text-amber-500" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span></span>
+            <span id="t-stat-rating" class="font-body text-[11px] text-light-on-surface-variant dark:text-dark-on-surface-variant">Rating</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="px-page-margin flex flex-col gap-4">
+
+      <!-- Colorful Membership & Subscription Plans (Synced from Admin Panel) -->
+      <section id="mobile-subscription-showcase" aria-label="Subscription plans" class="flex flex-col gap-2.5">
+          <button type="button" id="choose-plan-banner-btn" class="w-full text-left p-4 rounded-2xl bg-gradient-to-br from-indigo-700 to-violet-800 text-white shadow-sm flex flex-col gap-1.5 active:scale-[0.99] transition-transform">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-black/25 text-white font-label text-label-sm">Apna Ghar Membership</span>
+              <span class="inline-flex items-center gap-1 font-mono text-mono-sm text-white/95">
+                <span>3 Plans</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <h2 class="font-headline text-title-lg">Choose Your Plan</h2>
+            <p class="font-body text-body-sm text-white/95">Tap to view package details &amp; buy</p>
+          </button>
+          <div class="flex gap-2.5 overflow-x-auto pb-1">
+            
+                
+              
+                
+              
+                
+              
+          </div>
+        </section>
+
+      <!-- 1. Account -->
+      <div class="flex flex-col gap-2">
+        <h3 class="px-1 font-label text-[11px] uppercase tracking-wider text-light-on-surface-variant dark:text-dark-on-surface-variant">Account &amp; Listings</h3>
+      <section aria-label="Account and activity" class="rounded-2xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant/60 dark:border-dark-outline-variant shadow-sm overflow-hidden">
+        <div class="divide-y divide-light-outline-variant/40 dark:divide-dark-outline-variant">
+
+        <!-- Property Listing Manager -->
+        <div>
+          <button type="button" id="toggle-listings-btn" aria-expanded="false" class="w-full px-4 py-3.5 flex items-center justify-between gap-3 hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change text-left">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="w-9 h-9 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home_work</span>
+              </span>
+              <div class="min-w-0">
+                <p id="t-manage-title" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Property Listings</p>
+                <p id="t-manage-sub" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Edit, pause, or delete your properties</p>
+              </div>
+            </div>
+            <span id="listings-chevron" class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+          </button>
+
+          <!-- Expandable Inside Property Listings Panel -->
+          <div id="listings-drawer" hidden class="p-3.5 bg-light-surface-container-low/60 dark:bg-dark-surface-container-low flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span id="t-listings-heading" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">My Listings</span>
+              <a href="../agent-dashboard/AgentDashboard.html#panel-post" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">add</span>
+                <span id="t-post-new">Post New</span>
+              </a>
+            </div>
+
+            <div id="my-listings-container" class="flex flex-col gap-2.5">
+              <!-- Listing 1 -->
+              <article data-listing-id="1" data-status="live" class="listing-item p-3 rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-sm flex flex-col gap-2.5">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4ugeYSaUkE5__8DktHOmOViTnYTRSS95y7xUUwndhJUGVTtTbnhL8vsbIzHGr0L9fuglz_Z1Gv3v6xfUmXltNNzSYtT5REljwx5zjYcOzCzSn6WGyH_ZyG1gfTgG7xWsQXhpob3ALPL9aK2cDrgNyrdvFP5jQgIgbdEH8soD-bxZaFrPVjlklxO3-O3u6v27q6JxM7tpDvx0zGOhXhS79pQ_tqCp1d9pQS2Vu9OqFkH_guCTUzfndVrLxdNiZNg" alt="Saffron Thick Villa" class="w-16 h-14 rounded-lg object-cover shrink-0" data-stitch-original-src="3df1f9d84afa1f73===../../images/prop_terracotta_villa.jpg">
+                  <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="listing-title font-title text-label-lg text-light-on-surface dark:text-dark-on-surface truncate">Saffron Thick Villa</span>
+                      <span class="listing-status px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-dark-surface-container text-emerald-800 dark:text-emerald-400 font-label text-label-sm inline-flex items-center gap-1 shrink-0">
+                        <span class="status-icon material-symbols-outlined text-body-sm text-emerald-700" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                        <span class="status-text">Live</span>
+                      </span>
+                    </div>
+                    <div class="flex items-center justify-between text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                      <span class="listing-price font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums">₹3.40 Cr</span>
+                      <span class="font-body text-body-sm tabular-nums">148 views</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Inline Edit Form -->
+                <div class="listing-edit-form pt-2 border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-2" hidden>
+                  <div class="grid grid-cols-2 gap-2">
+                    <input type="text" value="Saffron Thick Villa" aria-label="Property title" class="edit-title-input w-full px-2.5 py-1.5 rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-sm text-light-on-surface dark:text-dark-on-surface">
+                    <input type="text" value="₹3.40 Cr" aria-label="Property price" class="edit-price-input w-full px-2.5 py-1.5 rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-sm font-mono text-light-on-surface dark:text-dark-on-surface">
+                  </div>
+                  <button type="button" class="save-listing-btn self-end px-3 py-1 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm">Save</button>
+                </div>
+
+                <!-- Edit / Pause / Delete Action Row -->
+                <div class="pt-2 border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-3 gap-1.5">
+                  <button type="button" class="btn-edit-listing py-1.5 px-2 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-sm flex items-center justify-center gap-1 hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">edit</span>
+                    <span>Edit</span>
+                  </button>
+                  <button type="button" class="btn-pause-listing py-1.5 px-2 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-sm flex items-center justify-center gap-1 hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span class="pause-icon material-symbols-outlined text-body-sm text-amber-700" aria-hidden="true">pause_circle</span>
+                    <span class="pause-text">Pause</span>
+                  </button>
+                  <button type="button" class="btn-delete-listing py-1.5 px-2 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm flex items-center justify-center gap-1 hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">delete</span>
+                    <span>Delete</span>
+                  </button>
+                </div>
+              </article>
+
+              <!-- Listing 2 -->
+              <article data-listing-id="2" data-status="live" class="listing-item p-3 rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-sm flex flex-col gap-2.5">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsx3-qlMQGCfE6syEZC_0uxq4THHGJyGjDfn1jeO_ucLWwL8b4gZ2rMKo_-9U2dEHLYrpg28ixsZzI-0AdRklVP1eTYHCF5FFKDyNm4rJjCv9Vs_akuX_hGiXf_Q27G-L8J65EXxtluzoXYk3DP_GYJ9EzdSrsA0qw_Nim5weKHKI2DjWVhza9SXhKLDs_qy4cBcv92uENyc6gaKmNoWX7TaNmWFJyIcg_S77uJqj0V2vl6MyLszaqUEeEAQ" alt="2-Bed Residence" class="w-16 h-14 rounded-lg object-cover shrink-0" data-stitch-original-src="6fbaf5430aae46af===../../images/prop_modern_living.jpg">
+                  <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="listing-title font-title text-label-lg text-light-on-surface dark:text-dark-on-surface truncate">2-Bed Residence</span>
+                      <span class="listing-status px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-dark-surface-container text-emerald-800 dark:text-emerald-400 font-label text-label-sm inline-flex items-center gap-1 shrink-0">
+                        <span class="status-icon material-symbols-outlined text-body-sm text-emerald-700" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                        <span class="status-text">Live</span>
+                      </span>
+                    </div>
+                    <div class="flex items-center justify-between text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                      <span class="listing-price font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums">₹1.60 Cr</span>
+                      <span class="font-body text-body-sm">Sector 42, GGN</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Inline Edit Form -->
+                <div class="listing-edit-form pt-2 border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-2" hidden>
+                  <div class="grid grid-cols-2 gap-2">
+                    <input type="text" value="2-Bed Residence" aria-label="Property title" class="edit-title-input w-full px-2.5 py-1.5 rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-sm text-light-on-surface dark:text-dark-on-surface">
+                    <input type="text" value="₹1.60 Cr" aria-label="Property price" class="edit-price-input w-full px-2.5 py-1.5 rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-sm font-mono text-light-on-surface dark:text-dark-on-surface">
+                  </div>
+                  <button type="button" class="save-listing-btn self-end px-3 py-1 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm">Save</button>
+                </div>
+
+                <!-- Edit / Pause / Delete Action Row -->
+                <div class="pt-2 border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-3 gap-1.5">
+                  <button type="button" class="btn-edit-listing py-1.5 px-2 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-sm flex items-center justify-center gap-1 hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">edit</span>
+                    <span>Edit</span>
+                  </button>
+                  <button type="button" class="btn-pause-listing py-1.5 px-2 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-sm flex items-center justify-center gap-1 hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span class="pause-icon material-symbols-outlined text-body-sm text-amber-700" aria-hidden="true">pause_circle</span>
+                    <span class="pause-text">Pause</span>
+                  </button>
+                  <button type="button" class="btn-delete-listing py-1.5 px-2 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm flex items-center justify-center gap-1 hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">delete</span>
+                    <span>Delete</span>
+                  </button>
+                </div>
+              </article>
+            </div>
+
+            <!-- Empty Listings State -->
+            <div id="listings-empty" hidden class="p-3 rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-center flex flex-col items-center gap-2">
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">No active property listings.</p>
+              <a href="../agent-dashboard/AgentDashboard.html#panel-post" class="px-4 py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm">Post a Property</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Saved Properties -->
+        <a href="../saved-properties/SavedProperties.html" class="w-full px-4 py-3.5 flex items-center justify-between gap-3 hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="w-9 h-9 rounded-xl bg-rose-50 dark:bg-rose-950/50 text-rose-600 dark:text-rose-300 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+            </span>
+            <div class="min-w-0">
+              <p class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Saved Properties</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Your shortlisted homes &amp; villas</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <span class="px-2 py-0.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums">3</span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+        </a>
+
+        <!-- Subscription & Payments -->
+        <div>
+          <button type="button" data-drawer="drawer-payments" aria-expanded="false" class="settings-drawer-btn w-full px-4 py-3.5 flex items-center justify-between gap-3 hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change text-left">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="w-9 h-9 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">account_balance_wallet</span>
+              </span>
+              <div class="min-w-0">
+                <p class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Payments &amp; Plan</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Apna Ghar Pro · UPI &amp; billing</p>
+              </div>
+            </div>
+            <span class="drawer-chevron material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+          </button>
+          <div id="drawer-payments" hidden class="px-4 pb-3.5 pt-2 bg-light-surface-container-low/60 dark:bg-dark-surface-container-low flex flex-col gap-2">
+            <div class="p-2.5 rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex items-center justify-between gap-2">
+              <div>
+                <p class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Apna Ghar Pro Plan</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Renews 15 Jan · ₹999/mo</p>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-dark-surface-container text-emerald-800 dark:text-emerald-400 font-label text-label-sm">Active</span>
+            </div>
+            <div class="p-2.5 rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex items-center justify-between gap-2">
+              <span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">UPI Autopay</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">rohan@okicici</span>
+            </div>
+          </div>
+        </div>
+
+        </div>
+      </section>
+      </div>
+
+      <!-- 2. General -->
+      <div class="flex flex-col gap-2">
+        <h3 class="px-1 font-label text-[11px] uppercase tracking-wider text-light-on-surface-variant dark:text-dark-on-surface-variant">Preferences &amp; Support</h3>
+      <section aria-label="General preferences and security" class="rounded-2xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant/60 dark:border-dark-outline-variant shadow-sm overflow-hidden">
+        <div class="divide-y divide-light-outline-variant/40 dark:divide-dark-outline-variant">
+
+        <!-- Language & Preferences (EN / हिन्दी) -->
+        <div class="px-4 py-3.5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="w-9 h-9 rounded-xl bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">translate</span>
+            </span>
+            <div class="min-w-0">
+              <p id="t-lang-title" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Language</p>
+              <p id="t-lang-sub" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">English / हिन्दी · Alerts On</p>
+            </div>
+          </div>
+          <div class="flex items-center p-1 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant/70 dark:border-dark-outline-variant shrink-0 gap-0.5">
+            <button type="button" data-lang="en" aria-pressed="true" class="lang-btn px-3 py-1 rounded-full font-label text-label-sm shadow-sm transition-all duration-state-change ease-state-change active:scale-95 bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">EN</button>
+            <button type="button" data-lang="hi" aria-pressed="false" class="lang-btn px-3 py-1 rounded-full font-label text-label-sm transition-all duration-state-change ease-state-change active:scale-95 text-light-on-surface dark:text-dark-on-surface">हिन्दी</button>
+          </div>
+        </div>
+
+        <!-- Privacy & Security -->
+        <div>
+          <button type="button" data-drawer="drawer-privacy" aria-expanded="false" class="settings-drawer-btn w-full px-4 py-3.5 flex items-center justify-between gap-3 hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change text-left">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="w-9 h-9 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+              </span>
+              <div class="min-w-0">
+                <p class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Security</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">2FA, RERA KYC &amp; account lock</p>
+              </div>
+            </div>
+            <span class="drawer-chevron material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+          </button>
+          <div id="drawer-privacy" hidden class="px-4 pb-3.5 pt-2 bg-light-surface-container-low/60 dark:bg-dark-surface-container-low flex flex-col gap-2">
+            <div class="p-2.5 rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex items-center justify-between gap-2">
+              <span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">RERA &amp; Aadhaar KYC</span>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-dark-surface-container text-emerald-800 dark:text-emerald-400 font-label text-label-sm">Verified</span>
+            </div>
+            <div class="p-2.5 rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex items-center justify-between gap-2">
+              <span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">Two-Factor OTP Login</span>
+              <span class="font-label text-label-sm text-light-secondary">Enabled</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Help & Support -->
+        <div>
+          <button type="button" data-drawer="drawer-support" aria-expanded="false" class="settings-drawer-btn w-full px-4 py-3.5 flex items-center justify-between gap-3 hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change text-left">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="w-9 h-9 rounded-xl bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">info</span>
+              </span>
+              <div class="min-w-0">
+                <p class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Help Center</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">24x7 helpline, WhatsApp &amp; FAQs</p>
+              </div>
+            </div>
+            <span class="drawer-chevron material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+          </button>
+          <div id="drawer-support" hidden class="px-4 pb-3.5 pt-2 bg-light-surface-container-low/60 dark:bg-dark-surface-container-low flex flex-col gap-2">
+            <div class="grid grid-cols-2 gap-2">
+              <a href="tel:+919876543210" class="py-2 px-3 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm flex items-center justify-center gap-1.5">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">call</span>
+                <span>Call Support</span>
+              </a>
+              <a href="https://wa.me/919876543210" class="py-2 px-3 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm flex items-center justify-center gap-1.5">
+                <span class="material-symbols-outlined text-body-sm text-emerald-700" aria-hidden="true">chat</span>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+            <div id="drawer-faqs-list" class="flex flex-col gap-1.5 mt-1"></div>
+          </div>
+        </div>
+
+        <!-- Dark Mode / Light Mode Toggle -->
+        <div class="px-4 py-3.5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 flex items-center justify-center shrink-0">
+              <span id="theme-icon-light" class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dark_mode</span>
+              <span id="theme-icon-dark" class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true" hidden>light_mode</span>
+            </span>
+            <div class="min-w-0">
+              <p id="t-theme-title" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Dark Mode</p>
+              <p id="theme-label" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Light Mode</p>
+            </div>
+          </div>
+          <button type="button" id="theme-toggle" role="switch" aria-checked="false" aria-label="Toggle Dark Mode" class="w-12 h-7 rounded-full dark:bg-dark-secondary p-1 flex items-center border border-light-outline-variant/80 dark:border-dark-outline-variant transition-all duration-state-change ease-state-change shrink-0 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary justify-start bg-light-surface-container-highest">
+            <span class="w-5 h-5 rounded-full bg-light-surface-container-lowest shadow-md"></span>
+          </button>
+        </div>
+
+        <!-- About Apna Ghar -->
+        <div>
+          <button type="button" data-drawer="drawer-about" aria-expanded="false" class="settings-drawer-btn w-full px-4 py-3.5 flex items-center justify-between gap-3 hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change text-left">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="w-9 h-9 rounded-xl bg-violet-50 dark:bg-violet-950/60 text-violet-700 dark:text-violet-300 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">apps</span>
+              </span>
+              <div class="min-w-0">
+                <p class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">About Apna Ghar</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">v2.4.0 · Description &amp; Roadmap</p>
+              </div>
+            </div>
+            <span class="drawer-chevron material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+          </button>
+          <div id="drawer-about" hidden class="px-4 pb-3.5 pt-2 bg-light-surface-container-low/60 dark:bg-dark-surface-container-low flex flex-col gap-2.5">
+            <div class="p-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest grid grid-cols-2 gap-1">
+              <button type="button" data-about-panel="about-desc-panel" class="about-tab py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">Description</button>
+              <button type="button" data-about-panel="about-future-panel" class="about-tab py-1.5 rounded-full text-light-on-surface font-label text-label-sm transition-colors duration-state-change">Future Roadmap</button>
+            </div>
+            <div id="about-desc-panel" class="about-panel p-2.5 rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex flex-col gap-1.5">
+              <p id="about-cms-text" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">Apna Ghar connects buyers, renters, and property owners with RERA-verified homes, transparent EMI insights, and one-tap WhatsApp or phone tours—with zero hidden brokerage.</p>
+            </div>
+            <div id="about-future-panel" hidden class="about-panel flex flex-col gap-1.5">
+              <div class="p-2.5 rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex items-center justify-between gap-2">
+                <span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">360° Virtual Walkthroughs</span>
+                <span class="font-label text-label-sm text-light-secondary">Soon</span>
+              </div>
+              <div class="p-2.5 rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest flex items-center justify-between gap-2">
+                <span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">AI Vastu Score Scanner</span>
+                <span class="font-label text-label-sm text-amber-800">Beta</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        </div>
+      </section>
+      </div>
+
+      <!-- Sign Out Slide to Confirm -->
+      <div id="logout-btn" class="relative w-full h-14 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-error/30 shadow-sm overflow-hidden select-none touch-none flex items-center justify-center p-1.5 transition-all duration-300 ease-out">
+        <div id="logout-track-fill" class="absolute inset-y-0 left-0 bg-light-error-container pointer-events-none transition-colors duration-300" style="width: 0px;"></div>
+        <span id="logout-label" class="relative z-10 font-label text-label-md text-light-error pointer-events-none transition-all duration-200">Slide to Sign Out</span>
+        <div id="logout-confirmed-center" hidden class="relative z-20 flex items-center justify-center gap-2 text-white pointer-events-none">
+          <span id="logout-tick-badge" class="w-7 h-7 rounded-full bg-white text-emerald-700 flex items-center justify-center shadow-sm">
+            <svg id="logout-tick-svg" class="w-4 h-4 text-emerald-700" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path id="logout-tick-path" d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+          <span class="font-label text-label-lg text-white">Signed Out</span>
+        </div>
+        <span id="logout-hint" class="absolute right-4 z-10 material-symbols-outlined text-title-md text-light-error/50 pointer-events-none transition-opacity duration-200" aria-hidden="true">double_arrow</span>
+        <button type="button" id="logout-knob" role="slider" aria-label="Slide to Sign Out" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" class="absolute left-1.5 top-1.5 w-11 h-11 rounded-full bg-light-error text-light-on-primary shadow-md flex items-center justify-center cursor-grab active:cursor-grabbing z-20 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-error">
+          <span id="logout-knob-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+        </button>
+      </div>
+
+      </div>
+    </main>
+
+    <nav id="bottom-pill-nav" aria-label="Primary navigation" class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[358px] max-w-[calc(100%-32px)] h-[62px] rounded-full bg-light-primary px-2 flex items-center justify-between gap-1 shadow-lg border border-white/10 z-30 select-none">
+      <a href="../home-discovery/HomeDiscovery.html" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Home</span>
+      </a>
+      <a href="../map-search/MapSearch.html" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">explore</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Explore</span>
+      </a>
+      <a href="../agent-dashboard/AgentDashboard.html#panel-post" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_circle</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Listing</span>
+      </a>
+      <a href="../saved-properties/SavedProperties.html" class="flex-1 h-11 rounded-full flex flex-col items-center justify-center gap-0.5 text-white/80 hover:text-white transition-colors">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+        <span class="font-label text-[10px] font-medium leading-none tracking-tight">Saved</span>
+      </a>
+      <a href="../profile-settings/ProfileSettings.html" aria-current="page" class="h-11 px-3.5 rounded-full bg-white text-light-primary flex items-center justify-center gap-1.5 shadow-sm shrink-0">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+        <span class="font-label text-[12px] font-bold leading-none tracking-tight">Profile</span>
+      </a>
+    </nav>
+
+    <!-- Plan Package Details & Buy Modal -->
+    <div id="plan-detail-modal" class="fixed inset-0 z-50 bg-light-primary/50 backdrop-blur-sm flex items-end sm:items-center justify-center p-3" hidden>
+      <div class="w-full max-w-[366px] rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-xl border border-light-outline-variant p-4 flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="w-8 h-8 rounded-full bg-light-secondary-container text-light-secondary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">workspace_premium</span>
+            </span>
+            <div>
+              <h2 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Package Details</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Review benefits before buying</p>
+            </div>
+          </div>
+          <button type="button" id="close-plan-modal" aria-label="Close package details" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Plan Switcher Tabs -->
+        <div id="modal-plan-tabs" class="flex items-center gap-1.5 overflow-x-auto pb-0.5"><button type="button" data-modal-plan="1" class="shrink-0 px-3 py-1 rounded-full font-label text-label-sm transition-colors bg-light-primary text-light-on-primary">Apna Ghar Pro</button><button type="button" data-modal-plan="2" class="shrink-0 px-3 py-1 rounded-full font-label text-label-sm transition-colors bg-light-surface-container-low text-light-on-surface">VIP Diamond Boost</button><button type="button" data-modal-plan="3" class="shrink-0 px-3 py-1 rounded-full font-label text-label-sm transition-colors bg-light-surface-container-low text-light-on-surface">Emerald Starter</button></div>
+
+        <!-- Selected Plan Hero Card -->
+        <div id="modal-plan-hero" class="p-3.5 rounded-md bg-gradient-to-br from-indigo-700 to-violet-800 text-white flex flex-col gap-1">
+          <div class="flex items-center justify-between gap-2">
+            <span id="modal-plan-badge" class="px-2.5 py-0.5 rounded-full bg-black/25 text-white font-label text-label-sm">Most Popular</span>
+            <span id="modal-plan-validity" class="font-mono text-mono-sm text-white/90">30 Days</span>
+          </div>
+          <p id="modal-plan-name" class="font-headline text-title-lg mt-1">Apna Ghar Pro</p>
+          <p id="modal-plan-price" class="font-mono text-title-md tabular-nums">₹999/mo</p>
+        </div>
+
+        <!-- Package Description -->
+        <div class="p-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/80 flex flex-col gap-2">
+          <p class="font-label text-label-sm text-light-on-surface-variant">Package Description</p>
+          <p id="modal-plan-desc" class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface text-pretty">Built for active sellers &amp; agents listing multiple homes with priority buyer inquiries and verified seller trust.</p>
+          <div class="pt-2 border-t border-light-outline-variant/60 flex flex-col gap-1.5">
+            <p class="font-label text-label-sm text-light-on-surface-variant">What&#39;s Included</p>
+            <ul id="modal-plan-features" class="flex flex-col gap-1.5">
+            <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-body-md text-success shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span>10 Active Listings</span>
+            </li>
+          
+            <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-body-md text-success shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span>Verified Seller Badge</span>
+            </li>
+          
+            <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-body-md text-success shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span>Priority Search Placement</span>
+            </li>
+          
+            <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-body-md text-success shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span>Direct WhatsApp &amp; Call Leads</span>
+            </li>
+          </ul>
+          </div>
+        </div>
+
+        <!-- Payment Method Selector (Shown before Buy) -->
+        <div id="modal-pay-methods" class="flex flex-col gap-1.5" hidden>
+          <p class="font-label text-label-sm text-light-on-surface-variant">Pay Via</p>
+          <div class="grid grid-cols-3 gap-1.5">
+            <button type="button" data-pay="UPI" class="modal-pay-chip py-1.5 px-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">UPI</button>
+            <button type="button" data-pay="Card" class="modal-pay-chip py-1.5 px-2 rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-sm">Card</button>
+            <button type="button" data-pay="NetBanking" class="modal-pay-chip py-1.5 px-2 rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-sm">NetBanking</button>
+          </div>
+        </div>
+
+        <!-- Buy / Active CTA -->
+        <button type="button" id="modal-buy-plan-btn" class="w-full py-2.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span id="modal-buy-plan-label">Current Active Plan ✓</span>
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const profileAvatar = document.getElementById('profile-avatar');
+    const dpInput = document.getElementById('dp-upload-input');
+    const changeDpLabel = document.getElementById('change-dp-label');
+
+    try {
+      const savedDp = localStorage.getItem('apna_ghar_profile_dp');
+      const savedName = localStorage.getItem('apna_ghar_profile_name');
+      const savedCity = localStorage.getItem('apna_ghar_profile_city');
+      if (savedDp && profileAvatar) profileAvatar.src = savedDp;
+      if (savedName) {
+        document.getElementById('profile-name').textContent = savedName;
+        document.getElementById('input-name').value = savedName;
+      }
+      if (savedCity) {
+        document.getElementById('profile-city').textContent = savedCity;
+        document.getElementById('input-city').value = savedCity;
+      }
+    } catch (e) {}
+
+    if (dpInput) {
+      dpInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const dataUrl = ev.target && ev.target.result;
+          if (!dataUrl) return;
+          profileAvatar.src = dataUrl;
+          try {
+            localStorage.setItem('apna_ghar_profile_dp', dataUrl);
+          } catch (err) {}
+          if (changeDpLabel) {
+            changeDpLabel.textContent = 'Saved ✓';
+            setTimeout(() => {
+              changeDpLabel.textContent = 'Change Photo';
+            }, 1800);
+          }
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    const editBtn = document.getElementById('edit-profile-btn');
+    const editForm = document.getElementById('edit-profile-form');
+    editBtn.addEventListener('click', () => {
+      editForm.hidden = !editForm.hidden;
+    });
+
+    document.getElementById('save-profile-btn').addEventListener('click', () => {
+      const nextName = document.getElementById('input-name').value.trim();
+      const nextCity = document.getElementById('input-city').value.trim();
+      if (nextName) {
+        document.getElementById('profile-name').textContent = nextName;
+        try { localStorage.setItem('apna_ghar_profile_name', nextName); } catch (e) {}
+      }
+      if (nextCity) {
+        document.getElementById('profile-city').textContent = nextCity;
+        try { localStorage.setItem('apna_ghar_profile_city', nextCity); } catch (e) {}
+      }
+      editForm.hidden = true;
+    });
+
+    // English / Hindi Language Switcher
+    const i18n = {
+      en: {
+        pageTitle: 'Profile & Settings',
+        statListings: 'My Listings',
+        statSaved: 'Saved',
+        statRating: 'Rating',
+        langTitle: 'Language',
+        themeTitle: 'Theme Mode',
+        manageTitle: 'Property Listings',
+        manageSub: 'Edit, pause, or delete your properties',
+        listingsHeading: 'My Listings',
+        postNew: 'Post New',
+        signOut: 'Sign Out'
+      },
+      hi: {
+        pageTitle: 'प्रोफ़ाइल और सेटिंग्स',
+        statListings: 'मेरी प्रॉपर्टी',
+        statSaved: 'सेव्ड',
+        statRating: 'रेटिंग',
+        langTitle: 'भाषा',
+        themeTitle: 'थीम मोड',
+        manageTitle: 'प्रॉपर्टी लिस्टिंग',
+        manageSub: 'एडिट, पॉज़ या डिलीट करें',
+        listingsHeading: 'मेरी लिस्टिंग',
+        postNew: 'नई जोड़ें',
+        signOut: 'लॉग आउट'
+      }
+    };
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach((b) => {
+          b.setAttribute('aria-pressed', 'false');
+          b.classList.remove('bg-light-primary', 'dark:bg-dark-primary', 'text-light-on-primary', 'dark:text-dark-on-primary', 'shadow-sm');
+          b.classList.add('text-light-on-surface', 'dark:text-dark-on-surface');
+        });
+        btn.setAttribute('aria-pressed', 'true');
+        btn.classList.add('bg-light-primary', 'dark:bg-dark-primary', 'text-light-on-primary', 'dark:text-dark-on-primary', 'shadow-sm');
+        btn.classList.remove('text-light-on-surface', 'dark:text-dark-on-surface');
+
+        const copy = i18n[lang];
+        document.getElementById('t-page-title').textContent = copy.pageTitle;
+        document.getElementById('t-stat-listings').textContent = copy.statListings;
+        document.getElementById('t-stat-saved').textContent = copy.statSaved;
+        document.getElementById('t-stat-rating').textContent = copy.statRating;
+        document.getElementById('t-lang-title').textContent = copy.langTitle;
+        document.getElementById('t-theme-title').textContent = copy.themeTitle;
+        document.getElementById('t-manage-title').textContent = copy.manageTitle;
+        document.getElementById('t-manage-sub').textContent = copy.manageSub;
+        document.getElementById('t-listings-heading').textContent = copy.listingsHeading;
+        document.getElementById('t-post-new').textContent = copy.postNew;
+        document.getElementById('logout-label').textContent = copy.signOut;
+      });
+    });
+
+    // Dark Mode / Light Mode Switch
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeLabel = document.getElementById('theme-label');
+    const themeIconLight = document.getElementById('theme-icon-light');
+    const themeIconDark = document.getElementById('theme-icon-dark');
+    themeToggle.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      themeToggle.setAttribute('aria-checked', isDark ? 'true' : 'false');
+      themeToggle.classList.toggle('justify-end', isDark);
+      themeToggle.classList.toggle('justify-start', !isDark);
+      themeToggle.classList.toggle('bg-light-primary', isDark);
+      themeToggle.classList.toggle('bg-light-surface-container-highest', !isDark);
+      themeLabel.textContent = isDark ? 'Dark Mode' : 'Light Mode';
+      themeIconLight.hidden = isDark;
+      themeIconDark.hidden = !isDark;
+    });
+
+    // Property Listings Drawer Toggle
+    const toggleListingsBtn = document.getElementById('toggle-listings-btn');
+    const listingsDrawer = document.getElementById('listings-drawer');
+    const listingsChevron = document.getElementById('listings-chevron');
+    toggleListingsBtn.addEventListener('click', () => {
+      const expanded = toggleListingsBtn.getAttribute('aria-expanded') === 'true';
+      toggleListingsBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      listingsDrawer.hidden = expanded;
+      listingsChevron.textContent = expanded ? 'expand_more' : 'expand_less';
+    });
+
+    // Edit, Pause, Delete Property Actions
+    function updateListingsCount() {
+      const remaining = document.querySelectorAll('.listing-item').length;
+      document.getElementById('stat-listings-count').textContent = remaining;
+      document.getElementById('listings-empty').hidden = remaining > 0;
+    }
+
+    document.querySelectorAll('.listing-item').forEach((card) => {
+      const editFormEl = card.querySelector('.listing-edit-form');
+      const editBtnEl = card.querySelector('.btn-edit-listing');
+      const saveBtnEl = card.querySelector('.save-listing-btn');
+      const pauseBtnEl = card.querySelector('.btn-pause-listing');
+      const deleteBtnEl = card.querySelector('.btn-delete-listing');
+
+      editBtnEl.addEventListener('click', () => {
+        editFormEl.hidden = !editFormEl.hidden;
+      });
+
+      saveBtnEl.addEventListener('click', () => {
+        const nextTitle = card.querySelector('.edit-title-input').value.trim();
+        const nextPrice = card.querySelector('.edit-price-input').value.trim();
+        if (nextTitle) card.querySelector('.listing-title').textContent = nextTitle;
+        if (nextPrice) card.querySelector('.listing-price').textContent = nextPrice;
+        editFormEl.hidden = true;
+      });
+
+      pauseBtnEl.addEventListener('click', () => {
+        const isPaused = card.dataset.status === 'paused';
+        card.dataset.status = isPaused ? 'live' : 'paused';
+        const statusIcon = card.querySelector('.status-icon');
+        const statusText = card.querySelector('.status-text');
+        const pauseIcon = card.querySelector('.pause-icon');
+        const pauseText = card.querySelector('.pause-text');
+
+        statusIcon.textContent = isPaused ? 'check_circle' : 'pause_circle';
+        statusIcon.classList.toggle('text-success', isPaused);
+        statusIcon.classList.toggle('text-warning', !isPaused);
+        statusText.textContent = isPaused ? 'Live' : 'Paused';
+
+        pauseIcon.textContent = isPaused ? 'pause_circle' : 'play_circle';
+        pauseText.textContent = isPaused ? 'Pause' : 'Resume';
+      });
+
+      deleteBtnEl.addEventListener('click', () => {
+        card.remove();
+        updateListingsCount();
+      });
+    });
+
+    // About / Future Roadmap Tabs
+    document.querySelectorAll('.about-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.about-tab').forEach((t) => {
+          t.classList.remove('bg-light-primary', 'text-light-on-primary');
+          t.classList.add('text-light-on-surface');
+        });
+        tab.classList.add('bg-light-primary', 'text-light-on-primary');
+        tab.classList.remove('text-light-on-surface');
+        document.querySelectorAll('.about-panel').forEach((p) => { p.hidden = true; });
+        document.getElementById(tab.dataset.aboutPanel).hidden = false;
+      });
+    });
+
+    // Account & Settings Accordion Drawers
+    document.querySelectorAll('.settings-drawer-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const drawer = document.getElementById(btn.dataset.drawer);
+        const chevron = btn.querySelector('.drawer-chevron');
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+        drawer.hidden = expanded;
+        chevron.textContent = expanded ? 'expand_more' : 'expand_less';
+      });
+    });
+
+    // Slide to Confirm Sign Out
+    (function () {
+      const track = document.getElementById('logout-btn');
+      const knob = document.getElementById('logout-knob');
+      const fill = document.getElementById('logout-track-fill');
+      const label = document.getElementById('logout-label');
+      const hint = document.getElementById('logout-hint');
+      const confirmedCenter = document.getElementById('logout-confirmed-center');
+      const tickBadge = document.getElementById('logout-tick-badge');
+      const tickPath = document.getElementById('logout-tick-path');
+      const defaultLabel = label.textContent;
+
+      let dragging = false;
+      let startX = 0;
+      let currentDx = 0;
+      let confirmed = false;
+
+      function getMaxTravel() {
+        return Math.max(1, track.clientWidth - knob.offsetWidth - 12);
+      }
+
+      function setProgress(dx, animate) {
+        const max = getMaxTravel();
+        const clamped = Math.max(0, Math.min(dx, max));
+        currentDx = clamped;
+        const ratio = clamped / max;
+        knob.style.transition = animate ? 'transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease, opacity 0.25s ease' : 'background-color 0.25s ease';
+        fill.style.transition = animate ? 'width 0.32s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease' : 'background-color 0.25s ease';
+        knob.style.transform = `translateX(${clamped}px) scale(${dragging && !confirmed ? 1.05 : 1})`;
+        fill.style.width = clamped === 0 ? '0px' : `${clamped + knob.offsetWidth + 6}px`;
+        const pct = Math.round(ratio * 100);
+        knob.setAttribute('aria-valuenow', String(pct));
+        if (!confirmed) {
+          label.style.opacity = String(Math.max(0.25, 1 - ratio * 0.9));
+          const nearConfirm = ratio >= 0.65;
+          fill.classList.toggle('bg-light-error-container', !nearConfirm);
+          fill.classList.toggle('bg-success/25', nearConfirm);
+          knob.classList.toggle('bg-light-error', !nearConfirm);
+          knob.classList.toggle('bg-success', nearConfirm);
+        }
+      }
+
+      function confirmSlide() {
+        const max = getMaxTravel();
+        confirmed = true;
+        setProgress(max, true);
+
+        // Turn entire button green
+        track.classList.remove('bg-light-surface-container-lowest', 'dark:bg-dark-surface-container-lowest', 'border-light-error/30');
+        track.classList.add('bg-success', 'border-success', 'shadow-md');
+        fill.classList.remove('bg-light-error-container', 'bg-success/25');
+        fill.classList.add('bg-success');
+        fill.style.width = '100%';
+
+        // Hide sliding knob & show centered green tick + Signed Out text
+        knob.style.opacity = '0';
+        knob.style.pointerEvents = 'none';
+        label.hidden = true;
+        hint.style.opacity = '0';
+
+        confirmedCenter.hidden = false;
+        tickBadge.classList.remove('animate-signout-pop');
+        tickPath.classList.remove('animate-signout-tick');
+        void tickBadge.offsetWidth;
+        tickBadge.classList.add('animate-signout-pop');
+        tickPath.classList.add('animate-signout-tick');
+
+        setTimeout(() => {
+          confirmed = false;
+          track.classList.add('bg-light-surface-container-lowest', 'dark:bg-dark-surface-container-lowest', 'border-light-error/30');
+          track.classList.remove('bg-success', 'border-success', 'shadow-md');
+          fill.classList.add('bg-light-error-container');
+          fill.classList.remove('bg-success', 'bg-success/25');
+
+          confirmedCenter.hidden = true;
+          tickBadge.classList.remove('animate-signout-pop');
+          tickPath.classList.remove('animate-signout-tick');
+
+          knob.style.opacity = '1';
+          knob.style.pointerEvents = 'auto';
+          knob.classList.add('bg-light-error', 'text-light-on-primary');
+          knob.classList.remove('bg-success');
+
+          label.hidden = false;
+          label.textContent = defaultLabel;
+          label.style.opacity = '1';
+          hint.style.opacity = '1';
+          setProgress(0, true);
+        }, 2000);
+      }
+
+      knob.addEventListener('pointerdown', (e) => {
+        if (confirmed) return;
+        dragging = true;
+        startX = e.clientX - currentDx;
+        knob.setPointerCapture(e.pointerId);
+      });
+
+      knob.addEventListener('pointermove', (e) => {
+        if (!dragging || confirmed) return;
+        setProgress(e.clientX - startX, false);
+      });
+
+      function endDrag() {
+        if (!dragging) return;
+        dragging = false;
+        const max = getMaxTravel();
+        if (currentDx >= max * 0.85) {
+          confirmSlide();
+        } else {
+          setProgress(0, true);
+        }
+      }
+
+      knob.addEventListener('pointerup', endDrag);
+      knob.addEventListener('pointercancel', endDrag);
+      knob.addEventListener('keydown', (e) => {
+        if ((e.key === 'Enter' || e.key === 'ArrowRight') && !confirmed) {
+          confirmSlide();
+        }
+      });
+    })();
+
+    // Sync Colorful Subscription Plans from Admin Panel + Package Details & Buy Flow
+    (function () {
+      const tplClasses = {
+        indigo: 'bg-gradient-to-br from-indigo-700 to-violet-800 text-white',
+        emerald: 'bg-gradient-to-br from-emerald-700 to-teal-800 text-white',
+        sunset: 'bg-gradient-to-br from-amber-700 to-orange-800 text-white',
+        crimson: 'bg-gradient-to-br from-rose-700 to-pink-800 text-white'
+      };
+      const defaultData = {
+        bannerTemplate: 'indigo',
+        plans: [
+          {
+            id: 1,
+            name: 'Apna Ghar Pro',
+            price: '₹999/mo',
+            badge: 'Most Popular',
+            desc: 'Built for active sellers & agents listing multiple homes with priority buyer inquiries and verified seller trust.',
+            features: ['10 Active Listings', 'Verified Seller Badge', 'Priority Search Placement', 'Direct WhatsApp & Call Leads'],
+            tpl: 'indigo'
+          },
+          {
+            id: 2,
+            name: 'VIP Diamond Boost',
+            price: '₹2,499/mo',
+            badge: 'Best Value',
+            desc: 'Maximum visibility across Home Discovery banners, unlimited RERA listings, and dedicated relationship support.',
+            features: ['Unlimited Listings', 'Home Banner Spotlight', 'Instant Lead Alerts', 'Dedicated Account Manager'],
+            tpl: 'sunset'
+          },
+          {
+            id: 3,
+            name: 'Emerald Starter',
+            price: '₹499/mo',
+            badge: 'Starter',
+            desc: 'Quick boost for individual property owners & landlords looking to close deals faster without brokerage.',
+            features: ['2 Featured Listings', 'Direct Buyer Calls', 'Zero Brokerage Tag'],
+            tpl: 'emerald'
+          }
+        ]
+      };
+
+      let activePlanId = 1;
+      try {
+        const savedActive = localStorage.getItem('apna_ghar_active_plan');
+        if (savedActive) activePlanId = Number(savedActive) || 1;
+      } catch (e) {}
+
+      let inspectingPlanId = activePlanId;
+      let selectedPayMethod = 'UPI';
+
+      const modal = document.getElementById('plan-detail-modal');
+      const closeModalBtn = document.getElementById('close-plan-modal');
+      const modalTabs = document.getElementById('modal-plan-tabs');
+      const modalHero = document.getElementById('modal-plan-hero');
+      const modalBadge = document.getElementById('modal-plan-badge');
+      const modalName = document.getElementById('modal-plan-name');
+      const modalPrice = document.getElementById('modal-plan-price');
+      const modalDesc = document.getElementById('modal-plan-desc');
+      const modalFeatures = document.getElementById('modal-plan-features');
+      const modalPayMethods = document.getElementById('modal-pay-methods');
+      const modalBuyBtn = document.getElementById('modal-buy-plan-btn');
+      const modalBuyLabel = document.getElementById('modal-buy-plan-label');
+
+      function getSubscriptionData() {
+        let data = defaultData;
+        try {
+          const raw = localStorage.getItem('apna_ghar_subscriptions');
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && Array.isArray(parsed.plans) && parsed.plans.length) {
+              data = parsed;
+            }
+          }
+        } catch (e) {}
+        return data;
+      }
+
+      function renderPlanModal(planId) {
+        const data = getSubscriptionData();
+        const plans = data.plans || [];
+        const plan = plans.find((p) => Number(p.id) === Number(planId)) || plans[0];
+        if (!plan || !modal) return;
+
+        inspectingPlanId = plan.id;
+        const grad = tplClasses[plan.tpl] || tplClasses[data.bannerTemplate] || tplClasses.indigo;
+        const isCurrent = Number(plan.id) === Number(activePlanId);
+
+        if (modalTabs) {
+          modalTabs.innerHTML = plans.map((p) => {
+            const active = Number(p.id) === Number(plan.id);
+            return `<button type="button" data-modal-plan="${p.id}" class="shrink-0 px-3 py-1 rounded-full font-label text-label-sm transition-colors ${active ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container-low text-light-on-surface'}">${p.name}</button>`;
+          }).join('');
+          modalTabs.querySelectorAll('[data-modal-plan]').forEach((t) => {
+            t.addEventListener('click', () => renderPlanModal(Number(t.dataset.modalPlan)));
+          });
+        }
+
+        if (modalHero) modalHero.className = `p-3.5 rounded-md ${grad} flex flex-col gap-1`;
+        if (modalBadge) modalBadge.textContent = plan.badge || 'Plan';
+        if (modalName) modalName.textContent = plan.name;
+        if (modalPrice) modalPrice.textContent = plan.price;
+        if (modalDesc) modalDesc.textContent = plan.desc || 'Unlock verified buyer leads and boosted property visibility across Apna Ghar.';
+
+        const defaultPlanObj = defaultData.plans.find((d) => Number(d.id) === Number(plan.id));
+        const feats = Array.isArray(plan.features) && plan.features.length
+          ? (plan.features.length >= 3 ? plan.features : [...plan.features, ...((defaultPlanObj && defaultPlanObj.features) || []).filter((f) => !plan.features.includes(f))])
+          : ['Verified Seller Badge', 'Priority Search Visibility', 'Direct Buyer Calls & WhatsApp'];
+
+        if (modalFeatures) {
+          modalFeatures.innerHTML = feats.map((f) => `
+            <li class="flex items-center gap-2 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-body-md text-success shrink-0" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">check_circle</span>
+              <span>${f}</span>
+            </li>
+          `).join('');
+        }
+
+        if (modalPayMethods) modalPayMethods.hidden = isCurrent;
+        if (modalBuyBtn && modalBuyLabel) {
+          if (isCurrent) {
+            modalBuyBtn.className = 'w-full py-2.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg flex items-center justify-center gap-2';
+            modalBuyLabel.textContent = 'Current Active Plan ✓';
+          } else {
+            modalBuyBtn.className = 'w-full py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-md flex items-center justify-center gap-2 active:scale-95 transition-transform';
+            modalBuyLabel.textContent = `Buy Plan • ${plan.price}`;
+          }
+        }
+      }
+
+      function openPlanModal(planId) {
+        renderPlanModal(planId || activePlanId);
+        if (modal) modal.hidden = false;
+      }
+
+      if (closeModalBtn) {
+        closeModalBtn.addEventListener('click', () => {
+          if (modal) modal.hidden = true;
+        });
+      }
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) modal.hidden = true;
+        });
+      }
+
+      document.querySelectorAll('.modal-pay-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          selectedPayMethod = chip.dataset.pay || 'UPI';
+          document.querySelectorAll('.modal-pay-chip').forEach((c) => {
+            const active = c === chip;
+            c.classList.toggle('bg-light-primary', active);
+            c.classList.toggle('text-light-on-primary', active);
+            c.classList.toggle('bg-light-surface-container-low', !active);
+            c.classList.toggle('text-light-on-surface', !active);
+          });
+        });
+      });
+
+      if (modalBuyBtn) {
+        modalBuyBtn.addEventListener('click', () => {
+          if (Number(inspectingPlanId) === Number(activePlanId)) {
+            if (modal) modal.hidden = true;
+            return;
+          }
+          activePlanId = Number(inspectingPlanId);
+          try {
+            localStorage.setItem('apna_ghar_active_plan', String(activePlanId));
+          } catch (e) {}
+          modalBuyBtn.className = 'w-full py-2.5 rounded-full bg-success text-white font-label text-label-lg shadow-md flex items-center justify-center gap-2';
+          if (modalBuyLabel) modalBuyLabel.textContent = `Purchased via ${selectedPayMethod} ✓`;
+          renderMobileSubscriptions();
+          setTimeout(() => {
+            if (modal) modal.hidden = true;
+          }, 950);
+        });
+      }
+
+      function renderMobileSubscriptions() {
+        const container = document.getElementById('mobile-subscription-showcase');
+        if (!container) return;
+        const data = getSubscriptionData();
+        const bannerGrad = tplClasses[data.bannerTemplate] || tplClasses.indigo;
+        const plans = data.plans || [];
+
+        container.innerHTML = `
+          <button type="button" id="choose-plan-banner-btn" class="w-full text-left p-4 rounded-2xl bg-gradient-to-br from-light-primary via-emerald-950 to-emerald-900 text-white shadow-sm border border-white/10 flex flex-col gap-2 active:scale-[0.99] transition-transform">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-white/15 text-white font-label text-label-sm">Apna Ghar Membership</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white/10 font-mono text-[11px] text-white/95">
+                <span>${plans.length} Plans</span>
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <div>
+              <h2 class="font-headline text-title-lg text-white">Choose Your Plan</h2>
+              <p class="font-body text-body-sm text-white/80 mt-0.5">Tap to view package details &amp; upgrade</p>
+            </div>
+          </button>
+          <div class="flex gap-3 overflow-x-auto pb-1">
+            ${plans.map((p) => {
+              const isSelected = Number(p.id) === Number(activePlanId);
+              return `
+                <article class="w-[228px] shrink-0 rounded-2xl bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border ${isSelected ? 'border-emerald-800 ring-2 ring-emerald-800/15' : 'border-light-outline-variant/80 dark:border-dark-outline-variant'} shadow-sm p-3.5 flex flex-col justify-between gap-3">
+                  <div class="flex flex-col gap-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="px-2.5 py-0.5 rounded-full ${isSelected ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300' : 'bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant'} font-label text-label-sm">${p.badge || 'Plan'}</span>
+                      ${isSelected ? '<span class="w-2 h-2 rounded-full bg-emerald-800" aria-hidden="true"></span>' : ''}
+                    </div>
+                    <div>
+                      <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">${p.name}</p>
+                      <p class="font-mono text-title-md font-semibold text-light-primary dark:text-dark-primary tabular-nums mt-0.5">${p.price}</p>
+                    </div>
+                    <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant line-clamp-2">${p.desc || ((p.features && p.features[0]) || '')}</p>
+                  </div>
+                  <button type="button" data-pick-plan="${p.id}" class="pick-sub-plan w-full py-2 rounded-full ${isSelected ? 'bg-emerald-800 text-white' : 'bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container'} font-label text-label-sm transition-colors">
+                    ${isSelected ? 'Active Plan ✓' : 'View & Buy'}
+                  </button>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        `;
+
+        const bannerBtn = document.getElementById('choose-plan-banner-btn');
+        if (bannerBtn) {
+          bannerBtn.addEventListener('click', () => openPlanModal(activePlanId));
+        }
+
+        container.querySelectorAll('.pick-sub-plan').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            openPlanModal(Number(btn.dataset.pickPlan));
+          });
+        });
+      }
+
+      renderMobileSubscriptions();
+      window.addEventListener('storage', (e) => {
+        if (e.key === 'apna_ghar_subscriptions') renderMobileSubscriptions();
+      });
+    })();
+
+    // Sync CMS About & FAQs from Admin Panel
+    (function () {
+      function renderCmsContent() {
+        try {
+          const raw = localStorage.getItem('apna_ghar_cms');
+          if (!raw) return;
+          const cms = JSON.parse(raw);
+          const aboutEl = document.getElementById('about-cms-text');
+          if (aboutEl && cms.about) {
+            aboutEl.textContent = cms.about;
+          }
+          const faqsList = document.getElementById('drawer-faqs-list');
+          if (faqsList && Array.isArray(cms.faqs) && cms.faqs.length) {
+            faqsList.innerHTML = cms.faqs.map((f) => `
+              <div class="p-2.5 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant/60">
+                <p class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">${f.q}</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-0.5">${f.a}</p>
+              </div>
+            `).join('');
+          }
+        } catch (e) {}
+      }
+      renderCmsContent();
+      window.addEventListener('storage', (e) => {
+        if (e.key === 'apna_ghar_cms') renderCmsContent();
+      });
+    })();
+  </script>
+
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>

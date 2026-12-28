@@ -1,0 +1,6 @@
+{
+  "name": "Apna Ghar",
+  "description": "Discover RERA-verified homes, villas, apartments, and rentals across 15 Indian states with interactive map search, instant tour booking, and an agent listing studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

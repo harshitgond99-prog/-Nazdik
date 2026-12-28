@@ -1,0 +1,1231 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Detail &amp; Tour — Vastu &amp; Co.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1767cbc7246c49a3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F59E0B',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'light-primary': '#111315',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#272A2E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#3B5BDB',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE7FF',
+        'light-on-secondary-container': '#111315',
+        'light-tertiary': '#005C7A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E1F3FF',
+        'light-on-tertiary-container': '#003547',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F8F9FB',
+        'light-on-background': '#111315',
+        'light-surface': '#F8F9FB',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F6',
+        'light-surface-container': '#ECEEF2',
+        'light-surface-container-high': '#E5E7EB',
+        'light-surface-container-highest': '#D1D5DB',
+        'light-on-surface': '#111315',
+        'light-surface-variant': '#F3EFEA',
+        'light-on-surface-variant': '#525866',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#111315',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#DCE7FF',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#111315',
+        'dark-primary-container': '#272A2E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#93C5FD',
+        'dark-on-secondary': '#111315',
+        'dark-secondary-container': '#1E3A8A',
+        'dark-on-secondary-container': '#DCE7FF',
+        'dark-tertiary': '#7DD1FA',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#005C7A',
+        'dark-on-tertiary-container': '#E1F3FF',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0F1115',
+        'dark-on-background': '#F8F9FB',
+        'dark-surface': '#0F1115',
+        'dark-surface-dim': '#0F1115',
+        'dark-surface-bright': '#272A2E',
+        'dark-surface-container-lowest': '#16181D',
+        'dark-surface-container-low': '#1E2026',
+        'dark-surface-container': '#252830',
+        'dark-surface-container-high': '#2E323B',
+        'dark-surface-container-highest': '#3A3F4B',
+        'dark-on-surface': '#F8F9FB',
+        'dark-surface-variant': '#252830',
+        'dark-on-surface-variant': '#9CA3AF',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#2E323B',
+        'dark-inverse-surface': '#F8F9FB',
+        'dark-inverse-on-surface': '#111315',
+        'dark-inverse-primary': '#111315',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script data-stitch-original-src="ef753ae7c0357b3e===../../properties-data.js">// Shared State-Wise 105+ Properties Dataset for Apna Ghar
+(function (global) {
+  const STATE_SEEDS = [
+    {
+      state: 'Delhi NCR',
+      city: 'New Delhi',
+      areas: ['Vasant Vihar', 'Hauz Khas', 'Greater Kailash II', 'Defence Colony', 'Dwarka Sec 12', 'Saket', 'Chanakyapuri']
+    },
+    {
+      state: 'Maharashtra',
+      city: 'Mumbai & Pune',
+      areas: ['Bandra West, Mumbai', 'Powai, Mumbai', 'Andheri West, Mumbai', 'Worli Sea Face, Mumbai', 'Koregaon Park, Pune', 'Baner, Pune', 'Kalyani Nagar, Pune']
+    },
+    {
+      state: 'Haryana',
+      city: 'Gurugram',
+      areas: ['DLF Phase 4', 'Golf Course Road', 'Sohna Road', 'Sector 42', 'Nirvana Country', 'Palam Vihar', 'Sector 56']
+    },
+    {
+      state: 'Karnataka',
+      city: 'Bengaluru',
+      areas: ['Indiranagar', 'Koramangala', 'Whitefield', 'Jayanagar', 'Sadashivanagar', 'HSR Layout', 'Hebbal']
+    },
+    {
+      state: 'Telangana',
+      city: 'Hyderabad',
+      areas: ['Jubilee Hills', 'Banjara Hills', 'Gachibowli', 'Kondapur', 'Madhapur', 'Kokapet', 'Manikonda']
+    },
+    {
+      state: 'Uttar Pradesh',
+      city: 'Noida & Lucknow',
+      areas: ['Sector 150, Noida', 'Sector 62, Noida', 'Gomti Nagar, Lucknow', 'Hazratganj, Lucknow', 'Indirapuram, Ghaziabad', 'Vaishali, Ghaziabad', 'Greater Noida West']
+    },
+    {
+      state: 'Rajasthan',
+      city: 'Jaipur & Udaipur',
+      areas: ['Vaishali Nagar, Jaipur', 'Malviya Nagar, Jaipur', 'C-Scheme, Jaipur', 'Mansarovar, Jaipur', 'Fateh Sagar, Udaipur', 'Jagatpura, Jaipur', 'Bani Park, Jaipur']
+    },
+    {
+      state: 'Gujarat',
+      city: 'Ahmedabad & Surat',
+      areas: ['Satellite, Ahmedabad', 'SG Highway, Ahmedabad', 'Bopal, Ahmedabad', 'Prahlad Nagar, Ahmedabad', 'Vesu, Surat', 'Piplod, Surat', 'Alkapuri, Vadodara']
+    },
+    {
+      state: 'Tamil Nadu',
+      city: 'Chennai',
+      areas: ['Adyar', 'Anna Nagar', 'Besant Nagar', 'Boat Club Road', 'Velachery', 'OMR Sholinganallur', 'T. Nagar']
+    },
+    {
+      state: 'West Bengal',
+      city: 'Kolkata',
+      areas: ['Salt Lake Sector V', 'New Town', 'Ballygunge', 'Alipore', 'Park Street', 'Rajarhat', 'Tollygunge']
+    },
+    {
+      state: 'Goa',
+      city: 'North & South Goa',
+      areas: ['Porvorim', 'Assagao', 'Candolim', 'Anjuna', 'Dona Paula', 'Panaji', 'Colva']
+    },
+    {
+      state: 'Kerala',
+      city: 'Kochi & Trivandrum',
+      areas: ['Kakkanad, Kochi', 'Marine Drive, Kochi', 'Edappally, Kochi', 'Panampilly Nagar, Kochi', 'Kowdiar, Trivandrum', 'Kazhakootam, Trivandrum', 'Vyttila, Kochi']
+    },
+    {
+      state: 'Punjab',
+      city: 'Mohali & Ludhiana',
+      areas: ['Sector 70, Mohali', 'Aerocity, Mohali', 'Sarabha Nagar, Ludhiana', 'Model Town, Ludhiana', 'Ranjit Avenue, Amritsar', 'Zirakpur', 'Kharar']
+    },
+    {
+      state: 'Madhya Pradesh',
+      city: 'Indore & Bhopal',
+      areas: ['Vijay Nagar, Indore', 'Super Corridor, Indore', 'AB Road, Indore', 'Arera Colony, Bhopal', 'Kolar Road, Bhopal', 'Palasia, Indore', 'Rau, Indore']
+    },
+    {
+      state: 'Chandigarh',
+      city: 'Chandigarh',
+      areas: ['Sector 17', 'Sector 9', 'Sector 8', 'Sector 22', 'Sector 35', 'Sector 44', 'Manimajra']
+    }
+  ];
+
+  const CATEGORIES = ['Villa', 'Apartment', 'House', 'Bungalow', 'Farmhouse'];
+  const TITLE_PREFIXES = ['Saffron', 'Aravalli', 'Veranda', 'Emerald', 'Lotus', 'Royal', 'Skyline', 'Vastu', 'Serene', 'Palm'];
+  const TITLE_SUFFIXES = ['Courtyard Villa', '3BHK Residence', 'Sky Penthouse', 'Garden Bungalow', 'Estate Farmhouse', 'Heritage Home', 'Terrace Suites'];
+  const IMAGES = [
+    '../../images/prop_terracotta_villa.jpg',
+    '../../images/prop_modern_living.jpg',
+    '../../images/prop_penthouse_terrace.jpg'
+  ];
+  const BUY_PRICES = ['₹92 L', '₹1.25 Cr', '₹1.60 Cr', '₹2.15 Cr', '₹2.80 Cr', '₹3.40 Cr', '₹4.75 Cr'];
+  const RENT_PRICES = ['₹28,000/mo', '₹36,000/mo', '₹45,000/mo', '₹58,000/mo', '₹62,000/mo', '₹75,000/mo', '₹92,000/mo'];
+  const BEDS = ['2 Bed', '3 Bed', '3 Bed', '4 Bed', '5 Bed', '3 Bed', '4 Bed'];
+  const SQFTS = ['1,350 sq.ft', '1,820 sq.ft', '2,150 sq.ft', '2,600 sq.ft', '3,400 sq.ft', '1,980 sq.ft', '4,200 sq.ft'];
+
+  const list = [];
+  let idCounter = 101;
+
+  STATE_SEEDS.forEach((seed, sIdx) => {
+    seed.areas.forEach((areaRaw, aIdx) => {
+      const isRent = aIdx % 3 === 2;
+      const isNew = aIdx % 4 === 1;
+      const cat = CATEGORIES[(sIdx + aIdx) % CATEGORIES.length];
+      const prefix = TITLE_PREFIXES[(sIdx * 3 + aIdx) % TITLE_PREFIXES.length];
+      const suffix = TITLE_SUFFIXES[(sIdx + aIdx * 2) % TITLE_SUFFIXES.length];
+      const areaParts = areaRaw.split(',').map((x) => x.trim());
+      const area = areaParts[0];
+      const city = areaParts[1] || seed.city;
+
+      list.push({
+        id: idCounter++,
+        title: `${prefix} ${suffix}`,
+        state: seed.state,
+        city: city,
+        area: area,
+        loc: `${area}, ${city}, ${seed.state}`,
+        price: isRent ? RENT_PRICES[(sIdx + aIdx) % RENT_PRICES.length] : BUY_PRICES[(sIdx + aIdx) % BUY_PRICES.length],
+        mode: isRent ? 'rent' : (isNew ? 'new' : 'buy'),
+        category: cat,
+        beds: BEDS[aIdx % BEDS.length],
+        sqft: SQFTS[aIdx % SQFTS.length],
+        img: IMAGES[(sIdx + aIdx) % IMAGES.length],
+        status: (sIdx + aIdx) % 15 === 0 ? 'Pending' : 'Approved',
+        rera: true,
+        owner: aIdx % 2 === 0 ? 'Rohan Malhotra' : 'Ananya Sharma'
+      });
+    });
+  });
+
+  global.APNA_GHAR_STATES = STATE_SEEDS.map((s) => s.state);
+  global.APNA_GHAR_DEFAULT_PROPERTIES = list;
+
+  // Seed localStorage if empty or fewer than 100 properties
+  try {
+    const raw = global.localStorage && global.localStorage.getItem('apna_ghar_properties');
+    let existing = [];
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) existing = parsed;
+    }
+    if (existing.length < 100) {
+      const existingIds = new Set(existing.map((p) => String(p.id)));
+      const merged = [...existing, ...list.filter((p) => !existingIds.has(String(p.id)))];
+      global.localStorage.setItem('apna_ghar_properties', JSON.stringify(merged));
+    }
+  } catch (e) {}
+})(window);
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes heartPop {
+      0% { transform: scale(1); }
+      35% { transform: scale(1.42); }
+      65% { transform: scale(0.88); }
+      100% { transform: scale(1); }
+    }
+    @keyframes favRingBurst {
+      0% { transform: scale(0.65); opacity: 0.75; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+    @keyframes favParticleUp {
+      0% { transform: translate(0, 0) scale(0.6); opacity: 0.95; }
+      100% { transform: translate(var(--tx, 0px), var(--ty, -22px)) scale(1.1); opacity: 0; }
+    }
+    .animate-heart-pop { animation: heartPop 360ms cubic-bezier(0.2, 0, 0, 1) forwards; }
+    .animate-fav-ring { animation: favRingBurst 460ms cubic-bezier(0.2, 0, 0, 1) forwards; }
+    .animate-fav-particle { animation: favParticleUp 520ms cubic-bezier(0.2, 0, 0, 1) forwards; }
+    @keyframes animHeroZoom {
+      from { opacity: 0.7; transform: scale(1.06); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes animSheetUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes animFadeDown {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .anim-hero-img { animation: animHeroZoom 520ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .anim-header { animation: animFadeDown 340ms 60ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .anim-sheet { animation: animSheetUp 420ms 80ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    button, a { transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), background-color 160ms ease; }
+    button:active, a:active { transform: scale(0.97); }
+    @media (prefers-reduced-motion: reduce) {
+      .anim-hero-img, .anim-header, .anim-sheet { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    /* Tactile Matte & Soft Ambient Elevation */
+    button[class~="bg-light-secondary"], a[class~="bg-light-secondary"],
+    button[class~="bg-light-primary"], a[class~="bg-light-primary"] {
+      box-shadow: 0 2px 6px rgba(17,19,21,0.10), 0 6px 14px -4px rgba(59,91,219,0.22);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease, opacity 140ms ease;
+    }
+    button[class~="bg-light-secondary-container"], a[class~="bg-light-secondary-container"] {
+      box-shadow: inset 0 0 0 1px rgba(59,91,219,0.12), 0 1px 2px rgba(15,23,42,0.04);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease;
+    }
+    button[class~="bg-light-surface-container-lowest"], a[class~="bg-light-surface-container-lowest"],
+    button[class~="bg-light-surface-container-low"], a[class~="bg-light-surface-container-low"],
+    button[class~="bg-white"], a[class~="bg-white"],
+    button[class~="bg-white/95"], a[class~="bg-white/95"] {
+      box-shadow: 0 1px 3px rgba(15,23,42,0.06), 0 1px 2px rgba(15,23,42,0.04);
+      transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms ease, background-color 140ms ease;
+    }
+    span[class*="justify-center"][class*="shrink-0"]:not([class*="px-"]):has(> .material-symbols-outlined),
+    div[class*="justify-center"][class*="shrink-0"]:not([class*="px-"]):has(> .material-symbols-outlined) {
+      box-shadow: inset 0 0 0 1px rgba(15,23,42,0.05), 0 1px 2px rgba(15,23,42,0.04);
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container-lowest text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface-container-lowest flex flex-col relative">
+
+    <!-- Hero Property Gallery -->
+    <section id="hero-gallery-section" class="relative w-full overflow-hidden" aria-label="Property hero image">
+      <div id="hero-gallery-track" class="anim-hero-img flex transition-transform duration-500 ease-out will-change-transform" style="transform: translateX(0%);">
+        <img id="hero-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBbqvuMlPHZVJeNwpxoU3OTv_HizndJ9h50BbOuwNlRK4WvFXajbxxkAYWuhy0c2m8rfAu5gWTYJ7rjcOOTD-0Ci3UFGJBW8NvHLQOIgRZp7xx29HfXY0PBTZ5n3hIsqYIIGP1DFN7jxxNkCvzUJIt7BIvkksh2kG1nAw1XYeSjoVlZOgjzJbtQf3vLIitYuvIPY2HHvm0CEgWStVUdQLdSBd6xB4FBg_NN0Yk_Oxgi1856P_ZXVrL9LjA3le219A7dWQ9e" alt="Saffron Courtyard Villa exterior" class="w-full h-[340px] object-cover shrink-0" data-stitch-original-src="a557d704c7815b3e===../../images/prop_luxury_villa_driveway.jpg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsx3-qlMQGCfE6syEZC_0uxq4THHGJyGjDfn1jeO_ucLWwL8b4gZ2rMKo_-9U2dEHLYrpg28ixsZzI-0AdRklVP1eTYHCF5FFKDyNm4rJjCv9Vs_akuX_hGiXf_Q27G-L8J65EXxtluzoXYk3DP_GYJ9EzdSrsA0qw_Nim5weKHKI2DjWVhza9SXhKLDs_qy4cBcv92uENyc6gaKmNoWX7TaNmWFJyIcg_S77uJqj0V2vl6MyLszaqUEeEAQ" alt="Modern living room" class="w-full h-[340px] object-cover shrink-0" data-stitch-original-src="6fbaf5430aae46af===../../images/prop_modern_living.jpg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJJzCUGAUYsfA3o2VXPo9iCaCzkJH2wVDl7ibRZScS-XejMBLPEgEjbUPyarHavYVqEUm9R1RpAHHjzlzdoEKB4aPDFpQ0EaD7y0noKLkIw_jNf2tvpyt-rUMAUb1ISyTknJQu9UYS1-S16StDYaKGlmSjJOIeiQhvCWdxLYvZZVOiO1Z-6Nu3WWALZaiosLycSvAHeZUSB0mdw-2GBoVDXRWFMwnMdkEGLyceX8VvhOiXVwAAu577-NX2tbKcj1g" alt="Penthouse terrace view" class="w-full h-[340px] object-cover shrink-0" data-stitch-original-src="c39e94771c166e16===../../images/prop_penthouse_terrace.jpg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4ugeYSaUkE5__8DktHOmOViTnYTRSS95y7xUUwndhJUGVTtTbnhL8vsbIzHGr0L9fuglz_Z1Gv3v6xfUmXltNNzSYtT5REljwx5zjYcOzCzSn6WGyH_ZyG1gfTgG7xWsQXhpob3ALPL9aK2cDrgNyrdvFP5jQgIgbdEH8soD-bxZaFrPVjlklxO3-O3u6v27q6JxM7tpDvx0zGOhXhS79pQ_tqCp1d9pQS2Vu9OqFkH_guCTUzfndVrLxdNiZNg" alt="Courtyard pool view" class="w-full h-[340px] object-cover shrink-0" data-stitch-original-src="3df1f9d84afa1f73===../../images/prop_terracotta_villa.jpg">
+      </div>
+      <div class="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/25 to-transparent pointer-events-none"></div>
+      <div id="photo-counter" class="absolute bottom-9 right-4 z-20 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-xs text-white font-label text-[11px] font-semibold tabular-nums">
+        1 / 4
+      </div>
+
+      <header class="anim-header absolute top-4 left-4 right-4 flex items-center justify-between z-20">
+        <a href="../home-discovery/HomeDiscovery.html" aria-label="Back to Home" class="w-11 h-11 rounded-full bg-white/95 shadow-sm flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+        </a>
+        <div class="relative">
+          <button type="button" id="more-menu-btn" aria-label="Property options" aria-expanded="false" class="w-11 h-11 rounded-full bg-white/95 shadow-sm flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">more_vert</span>
+          </button>
+          <div id="more-menu-popover" hidden class="absolute right-0 mt-2 w-48 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant shadow-xl p-1.5 flex flex-col gap-1 z-30">
+            <button type="button" id="detail-fav" aria-pressed="false" class="w-full px-3 py-2 rounded-xl text-left font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 0;" aria-hidden="true">favorite</span>
+              <span id="fav-menu-label">Save Property</span>
+            </button>
+            <button type="button" id="share-btn" class="w-full px-3 py-2 rounded-xl text-left font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">share</span>
+              <span>Share Link</span>
+            </button>
+          </div>
+        </div>
+      </header>
+    </section>
+
+    <!-- Main Detail Body (Overlapping Architectural Sheet) -->
+    <main class="anim-sheet flex-1 -mt-6 relative z-10 rounded-t-[28px] px-page-margin pt-4 pb-28 flex flex-col gap-5 bg-light-surface-container-lowest shadow-[0_-8px_24px_rgba(15,23,42,0.06)]">
+      <div class="w-10 h-1 rounded-full bg-light-outline-variant mx-auto -mb-1" aria-hidden="true"></div>
+
+      <!-- Title, Price, Location & Rating -->
+      <section class="flex flex-col gap-1.5" aria-label="Property summary">
+        <div class="flex items-baseline justify-between gap-3">
+          <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-[21px] leading-tight font-bold text-light-on-surface">Saffron Courtyard Villa</h1>
+          <span data-design-text-token="headline-md" class="font-headline text-[21px] leading-tight font-bold text-light-primary tabular-nums shrink-0">₹3.40 Cr</span>
+        </div>
+
+        <div class="flex items-center gap-2.5 flex-wrap">
+          <div class="inline-flex items-center gap-1 font-body text-body-sm text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[16px] shrink-0" aria-hidden="true">location_on</span>
+            <span>Vasant Vihar, New Delhi</span>
+          </div>
+          <span id="live-distance-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-surface-container-low font-label text-[11px] font-medium text-light-on-surface-variant tabular-nums">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true"></span>
+            <span>2.4 km away</span>
+          </span>
+          <span class="inline-flex items-center gap-1 font-label text-label-md text-light-on-surface">
+            <span class="material-symbols-outlined text-[16px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span class="font-semibold tabular-nums">4.9/5</span>
+          </span>
+        </div>
+      </section>
+
+      <!-- 3-Column Architectural Spec Cards (Area / Rooms / Parking Spots) -->
+      <section class="grid grid-cols-3 gap-2.5" aria-label="Property specifications">
+        <div class="p-3 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant shadow-xs flex flex-col gap-2.5">
+          <div class="w-8 h-8 rounded-xl bg-light-surface-container-low flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">square_foot</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-[11px] text-light-on-surface-variant">Area</span>
+            <span class="font-title text-[13px] font-bold text-light-on-surface tabular-nums">2,450 sqft</span>
+          </div>
+        </div>
+        <div class="p-3 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant shadow-xs flex flex-col gap-2.5">
+          <div class="w-8 h-8 rounded-xl bg-light-surface-container-low flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">bed</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-[11px] text-light-on-surface-variant">Rooms</span>
+            <span class="font-title text-[13px] font-bold text-light-on-surface tabular-nums">4 Bed</span>
+          </div>
+        </div>
+        <div class="p-3 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant shadow-xs flex flex-col gap-2.5">
+          <div class="w-8 h-8 rounded-xl bg-light-surface-container-low flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface" aria-hidden="true">garage</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-[11px] text-light-on-surface-variant">Parking Spots</span>
+            <span class="font-title text-[13px] font-bold text-light-on-surface">Dual Garage</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Preview Horizontal Strip -->
+      <section class="flex flex-col gap-2.5" aria-label="Preview photos">
+        <h2 class="font-title text-title-md font-bold text-light-on-surface">Preview</h2>
+        <div class="flex items-center gap-2.5 overflow-x-auto pb-1">
+          <button type="button" data-img="../../images/prop_luxury_villa_driveway.jpg" class="thumb-btn w-[92px] h-[68px] shrink-0 rounded-2xl overflow-hidden border-2 border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbqvuMlPHZVJeNwpxoU3OTv_HizndJ9h50BbOuwNlRK4WvFXajbxxkAYWuhy0c2m8rfAu5gWTYJ7rjcOOTD-0Ci3UFGJBW8NvHLQOIgRZp7xx29HfXY0PBTZ5n3hIsqYIIGP1DFN7jxxNkCvzUJIt7BIvkksh2kG1nAw1XYeSjoVlZOgjzJbtQf3vLIitYuvIPY2HHvm0CEgWStVUdQLdSBd6xB4FBg_NN0Yk_Oxgi1856P_ZXVrL9LjA3le219A7dWQ9e" alt="Exterior view" class="w-full h-full object-cover" data-stitch-original-src="a557d704c7815b3e===../../images/prop_luxury_villa_driveway.jpg">
+          </button>
+          <button type="button" data-img="../../images/prop_modern_living.jpg" class="thumb-btn w-[92px] h-[68px] shrink-0 rounded-2xl overflow-hidden border-2 border-transparent">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsx3-qlMQGCfE6syEZC_0uxq4THHGJyGjDfn1jeO_ucLWwL8b4gZ2rMKo_-9U2dEHLYrpg28ixsZzI-0AdRklVP1eTYHCF5FFKDyNm4rJjCv9Vs_akuX_hGiXf_Q27G-L8J65EXxtluzoXYk3DP_GYJ9EzdSrsA0qw_Nim5weKHKI2DjWVhza9SXhKLDs_qy4cBcv92uENyc6gaKmNoWX7TaNmWFJyIcg_S77uJqj0V2vl6MyLszaqUEeEAQ" alt="Living room" class="w-full h-full object-cover" data-stitch-original-src="6fbaf5430aae46af===../../images/prop_modern_living.jpg">
+          </button>
+          <button type="button" data-img="../../images/prop_penthouse_terrace.jpg" class="thumb-btn w-[92px] h-[68px] shrink-0 rounded-2xl overflow-hidden border-2 border-transparent">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJJzCUGAUYsfA3o2VXPo9iCaCzkJH2wVDl7ibRZScS-XejMBLPEgEjbUPyarHavYVqEUm9R1RpAHHjzlzdoEKB4aPDFpQ0EaD7y0noKLkIw_jNf2tvpyt-rUMAUb1ISyTknJQu9UYS1-S16StDYaKGlmSjJOIeiQhvCWdxLYvZZVOiO1Z-6Nu3WWALZaiosLycSvAHeZUSB0mdw-2GBoVDXRWFMwnMdkEGLyceX8VvhOiXVwAAu577-NX2tbKcj1g" alt="Terrace view" class="w-full h-full object-cover" data-stitch-original-src="c39e94771c166e16===../../images/prop_penthouse_terrace.jpg">
+          </button>
+          <button type="button" data-img="../../images/prop_terracotta_villa.jpg" class="thumb-btn w-[92px] h-[68px] shrink-0 rounded-2xl overflow-hidden border-2 border-transparent">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4ugeYSaUkE5__8DktHOmOViTnYTRSS95y7xUUwndhJUGVTtTbnhL8vsbIzHGr0L9fuglz_Z1Gv3v6xfUmXltNNzSYtT5REljwx5zjYcOzCzSn6WGyH_ZyG1gfTgG7xWsQXhpob3ALPL9aK2cDrgNyrdvFP5jQgIgbdEH8soD-bxZaFrPVjlklxO3-O3u6v27q6JxM7tpDvx0zGOhXhS79pQ_tqCp1d9pQS2Vu9OqFkH_guCTUzfndVrLxdNiZNg" alt="Courtyard view" class="w-full h-full object-cover" data-stitch-original-src="3df1f9d84afa1f73===../../images/prop_terracotta_villa.jpg">
+          </button>
+        </div>
+      </section>
+
+      <!-- Descriptions -->
+      <section class="flex flex-col gap-2" aria-label="Property descriptions">
+        <h2 class="font-title text-title-md font-bold text-light-on-surface">Descriptions</h2>
+        <p id="prop-desc-short" class="font-body text-body-md text-light-on-surface-variant text-pretty leading-relaxed">
+          Saffron Courtyard Villa offers modern luxury, Vastu-compliant sunlit layouts, and a private landscaped courtyard in the heart of Vasant Vihar...
+          <button type="button" id="read-more-btn" class="font-label text-label-md font-semibold text-light-primary hover:underline ml-0.5">Read more</button>
+        </p>
+        <p id="prop-desc-full" hidden class="font-body text-body-md text-light-on-surface-variant text-pretty leading-relaxed">
+          Saffron Courtyard Villa offers modern luxury, Vastu-compliant sunlit layouts, and a private landscaped courtyard in the heart of Vasant Vihar. RERA verified title (DLRERA2025P0014), double-height glazing, and dual EV garage.
+          <button type="button" id="read-less-btn" class="font-label text-label-md font-semibold text-light-primary hover:underline ml-0.5">Show less</button>
+        </p>
+      </section>
+
+      <!-- Real-Time Location & Map Preview -->
+      <section class="flex flex-col gap-2.5" aria-label="Property location">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md font-bold text-light-on-surface">Location</h2>
+          <span id="live-gps-pill" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container-low font-label text-[11px] font-semibold text-light-on-surface">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true"></span>
+            <span>Live</span>
+          </span>
+        </div>
+
+        <div class="rounded-2xl border border-light-outline-variant bg-light-surface-container-low overflow-hidden">
+          <!-- Stylized Live Map Canvas -->
+          <div class="relative h-36 w-full overflow-hidden" style="background-color: #EEF1F4;">
+            <svg class="w-full h-full" viewBox="0 0 360 144" preserveAspectRatio="none" aria-hidden="true">
+              <!-- Soft Green Parks & Blocks -->
+              <rect x="18" y="14" width="68" height="42" rx="10" fill="#DDECE2"></rect>
+              <rect x="255" y="78" width="88" height="50" rx="12" fill="#DDECE2"></rect>
+              <rect x="115" y="18" width="90" height="36" rx="8" fill="#E4E8EE"></rect>
+              <rect x="14" y="76" width="84" height="48" rx="8" fill="#E4E8EE"></rect>
+              <!-- Crisp White Roads -->
+              <path d="M0 64 H360 M0 112 H360 M102 0 V144 M236 0 V144" stroke="#FFFFFF" stroke-width="7" fill="none"></path>
+              <path d="M0 64 H360 M0 112 H360 M102 0 V144 M236 0 V144" stroke="#E2E8F0" stroke-width="1" fill="none"></path>
+              <path d="M0 132 Q130 92 220 52 T360 18" stroke="#FFFFFF" stroke-width="9" fill="none"></path>
+              <!-- Live Route Curve from You to Saffron Villa -->
+              <path d="M38 112 Q102 106 135 84 T180 72" stroke="#3B5BDB" stroke-width="2.5" stroke-dasharray="5 4" stroke-linecap="round" fill="none"></path>
+            </svg>
+            <!-- Property Pin -->
+            <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+              <span class="px-2.5 py-1 rounded-full bg-light-primary text-white font-label text-[11px] font-semibold shadow-md whitespace-nowrap mb-1">
+                Saffron Villa
+              </span>
+              <span class="w-3.5 h-3.5 rounded-full bg-light-primary border-2 border-white shadow"></span>
+            </div>
+            <!-- Live User Dot -->
+            <div class="absolute left-6 bottom-4 flex items-center gap-1.5">
+              <span class="w-3.5 h-3.5 rounded-full bg-light-secondary border-2 border-white shadow"></span>
+              <span class="px-2 py-0.5 rounded-full bg-white/95 font-label text-[10px] font-semibold text-light-on-surface shadow-xs">You</span>
+            </div>
+          </div>
+
+          <div class="p-3 bg-light-surface-container-lowest flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <p id="live-address-text" class="font-label text-label-md font-semibold text-light-on-surface truncate">Vasant Vihar, Block B, New Delhi</p>
+              <p id="live-eta-text" class="font-body text-[12px] text-light-on-surface-variant tabular-nums">2.4 km away · 8 min drive</p>
+            </div>
+            <a id="directions-btn" href="https://maps.google.com/?q=28.5603,77.1617" target="_blank" rel="noopener noreferrer" class="px-3.5 h-9 rounded-full bg-light-primary text-white font-label text-label-sm font-semibold inline-flex items-center gap-1.5 shrink-0 hover:bg-light-primary-container transition-colors">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">directions</span>
+              <span>Directions</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Separate Lister Profile Card -->
+      <section aria-label="Listed by">
+        <button type="button" id="view-profile-btn" class="w-full p-3.5 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant shadow-xs flex items-center justify-between gap-3 hover:bg-light-surface-container-low transition-colors text-left">
+          <div class="flex items-center gap-3 min-w-0">
+            <img id="lister-avatar" src="https://lh3.googleusercontent.com/aida/ALJJyrDVmpmy25lJY2BmAHP8p0tchlz1rayYAFc4MSLOm5JkqC2INpVx3G2Fu6U2_3Q-Kfa_Zu4oY6wMeVRUUYA9jWunxlkxU1qbWMaZn-Q7xyqulGEt-gtU7bh1lbnp4qQud7UsmAhTUIHonDDO0S0wkj5JJhaEuFhfFvgh9TQp5ahWIzHC9Ti2BJt8albTiYeKZ26GtlOM5ZFasUJMMawRGVfyMypaNQcxkwAJhz09cjsPq-784l0" alt="Rohan Mehta" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="c278b4166a5e0d3c===../../images/agent_rohan.jpg">
+            <div class="min-w-0">
+              <div class="flex items-center gap-1">
+                <p id="lister-name" class="font-title text-[15px] font-bold text-light-on-surface truncate">Rohan Mehta</p>
+                <span class="material-symbols-outlined text-[16px] text-light-secondary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Verified">verified</span>
+              </div>
+              <p class="font-body text-[12px] text-light-on-surface-variant truncate">Verified Advisor · 12 Listings</p>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container-low font-label text-[12px] font-semibold text-light-on-surface shrink-0">
+            <span>Profile</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+          </span>
+        </button>
+
+        <button type="button" id="open-booking-btn" class="mt-3 w-full h-12 px-5 rounded-2xl bg-light-primary hover:bg-light-primary-container text-white font-label text-[15px] font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_available</span>
+          <span>Book Visit Now</span>
+        </button>
+      </section>
+
+      <!-- More Properties to Explore -->
+      <section id="more-properties-section" class="flex flex-col gap-3 pt-2 border-t border-light-outline-variant" aria-label="More properties">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h2 class="font-title text-title-md font-bold text-light-on-surface">More Properties</h2>
+            <p class="font-body text-[12px] text-light-on-surface-variant">Tap any home below to view its full details</p>
+          </div>
+          <a href="../map-search/MapSearch.html" class="inline-flex items-center gap-0.5 font-label text-label-sm font-semibold text-light-primary hover:underline shrink-0">
+            <span>View All</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-0.5" role="group" aria-label="Filter more properties">
+          <button type="button" data-more-filter="all" class="more-filter-chip px-3.5 py-1.5 rounded-full bg-light-primary text-white font-label text-[12px] font-semibold shrink-0">
+            All
+          </button>
+          <button type="button" data-more-filter="Villa" class="more-filter-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-[12px] font-medium shrink-0 hover:text-light-on-surface">
+            Villas
+          </button>
+          <button type="button" data-more-filter="Apartment" class="more-filter-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-[12px] font-medium shrink-0 hover:text-light-on-surface">
+            Apartments
+          </button>
+          <button type="button" data-more-filter="House" class="more-filter-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-[12px] font-medium shrink-0 hover:text-light-on-surface">
+            Houses
+          </button>
+          <button type="button" data-more-filter="rent" class="more-filter-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-[12px] font-medium shrink-0 hover:text-light-on-surface">
+            Rentals
+          </button>
+        </div>
+
+        <!-- Property Cards List -->
+        <div id="more-properties-list" class="flex flex-col gap-4">
+          <article class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/70 shadow-sm p-2.5 flex flex-col gap-2.5">
+            <div class="relative rounded-xl overflow-hidden">
+              <a href="?prop=102" class="block">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsx3-qlMQGCfE6syEZC_0uxq4THHGJyGjDfn1jeO_ucLWwL8b4gZ2rMKo_-9U2dEHLYrpg28ixsZzI-0AdRklVP1eTYHCF5FFKDyNm4rJjCv9Vs_akuX_hGiXf_Q27G-L8J65EXxtluzoXYk3DP_GYJ9EzdSrsA0qw_Nim5weKHKI2DjWVhza9SXhKLDs_qy4cBcv92uENyc6gaKmNoWX7TaNmWFJyIcg_S77uJqj0V2vl6MyLszaqUEeEAQ" alt="Aravalli 3BHK Residence" class="w-full h-44 object-cover" data-stitch-original-src="6fbaf5430aae46af===../../images/prop_modern_living.jpg">
+              </a>
+              <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-sm text-white font-label text-[11px]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                  <span>For Sale</span>
+                </span>
+                <span class="px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-sm text-white font-label text-[11px]">Apartment</span>
+              </div>
+            </div>
+            <div class="px-0.5 flex flex-col gap-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-title text-title-md font-bold text-light-primary tabular-nums">₹1.60 Cr</span>
+                <span class="inline-flex items-center gap-1 font-label text-label-sm font-semibold text-light-on-surface">
+                  <span class="material-symbols-outlined text-[15px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="tabular-nums">4.8</span>
+                </span>
+              </div>
+              <a href="?prop=102">
+                <h3 class="font-title text-title-md font-semibold text-light-on-surface truncate">Aravalli 3BHK Residence</h3>
+              </a>
+              <p class="inline-flex items-center gap-1 font-body text-[12px] text-light-on-surface-variant truncate">
+                <span class="material-symbols-outlined text-[14px] shrink-0" aria-hidden="true">location_on</span>
+                <span class="truncate">Hauz Khas, New Delhi</span>
+              </p>
+              <div class="pt-1.5 flex items-center justify-between gap-2">
+                <span class="font-body text-[12px] text-light-on-surface-variant tabular-nums">3 Bed · 1,820 sq.ft</span>
+                <a href="?prop=102" class="px-3.5 py-1.5 rounded-full bg-light-primary text-white font-label text-label-sm flex items-center gap-1 hover:bg-light-primary-container transition-colors shrink-0">
+                  <span>View Home</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Floating Action Bar (Large WhatsApp + Call Buttons) -->
+    <div class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[calc(100%-24px)] max-w-[366px] z-30 p-2 rounded-full bg-white/95 backdrop-blur-md border border-light-outline-variant shadow-xl flex items-center gap-2.5">
+      <a id="whatsapp-btn" href="https://wa.me/919876543210?text=Hi%2C%20I%27m%20interested%20in%20Saffron%20Courtyard%20Villa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="flex-1 h-12 px-4 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-900 font-label text-[15px] font-semibold flex items-center justify-center gap-2 hover:bg-emerald-100 transition-colors">
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true">
+          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .16 5.33.16 11.9c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.88 11.88 0 0 0 5.75 1.47h.01c6.57 0 11.9-5.33 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44Zm-8.46 18.33h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.28c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.9-9.9 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"></path>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+      <a id="book-now-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="tel:+919876543210" class="flex-1 h-12 px-4 rounded-full bg-light-primary text-white font-label text-[15px] font-semibold flex items-center justify-center gap-2 shadow-sm hover:bg-light-primary-container transition-colors">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">call</span>
+        <span>Call</span>
+      </a>
+    </div>
+
+    <!-- Lister Profile Modal (No Phone / Email Shown) -->
+    <div id="lister-profile-modal" hidden class="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-end justify-center">
+      <div class="w-full max-w-[390px] bg-light-surface-container-lowest rounded-t-3xl p-5 pb-6 shadow-2xl flex flex-col gap-4 max-h-[85vh] overflow-y-auto">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-sm font-semibold uppercase tracking-wider text-light-on-surface-variant">Listed By</span>
+          <button type="button" id="close-profile-modal" aria-label="Close profile" class="w-9 h-9 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-3.5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVmpmy25lJY2BmAHP8p0tchlz1rayYAFc4MSLOm5JkqC2INpVx3G2Fu6U2_3Q-Kfa_Zu4oY6wMeVRUUYA9jWunxlkxU1qbWMaZn-Q7xyqulGEt-gtU7bh1lbnp4qQud7UsmAhTUIHonDDO0S0wkj5JJhaEuFhfFvgh9TQp5ahWIzHC9Ti2BJt8albTiYeKZ26GtlOM5ZFasUJMMawRGVfyMypaNQcxkwAJhz09cjsPq-784l0" alt="Rohan Mehta" class="w-16 h-16 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="c278b4166a5e0d3c===../../images/agent_rohan.jpg">
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5">
+              <h3 class="font-title text-title-md font-bold text-light-on-surface truncate">Rohan Mehta</h3>
+              <span class="material-symbols-outlined text-[18px] text-light-secondary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Verified">verified</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Verified Advisor · South Delhi &amp; NCR</p>
+            <div class="flex items-center gap-2 mt-1">
+              <span class="inline-flex items-center gap-1 font-label text-label-sm font-semibold text-light-on-surface">
+                <span class="material-symbols-outlined text-[15px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                4.9
+              </span>
+              <span class="text-light-outline-variant">·</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">12 Active Listings</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+          RERA-registered luxury residential specialist helping families find Vastu-compliant homes and independent villas across South Delhi.
+        </p>
+
+        <div class="flex flex-col gap-2">
+          <h4 class="font-label text-label-md font-bold text-light-on-surface">Recent Listings &amp; Photos</h4>
+          <div class="flex items-center gap-2.5 overflow-x-auto pb-1">
+            <div class="w-[132px] shrink-0 rounded-2xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbqvuMlPHZVJeNwpxoU3OTv_HizndJ9h50BbOuwNlRK4WvFXajbxxkAYWuhy0c2m8rfAu5gWTYJ7rjcOOTD-0Ci3UFGJBW8NvHLQOIgRZp7xx29HfXY0PBTZ5n3hIsqYIIGP1DFN7jxxNkCvzUJIt7BIvkksh2kG1nAw1XYeSjoVlZOgjzJbtQf3vLIitYuvIPY2HHvm0CEgWStVUdQLdSBd6xB4FBg_NN0Yk_Oxgi1856P_ZXVrL9LjA3le219A7dWQ9e" alt="Saffron Courtyard Villa" class="w-full h-20 object-cover" data-stitch-original-src="a557d704c7815b3e===../../images/prop_luxury_villa_driveway.jpg">
+              <div class="p-2">
+                <p class="font-label text-label-sm font-semibold text-light-on-surface truncate">Saffron Villa</p>
+                <p class="font-body text-body-xs text-light-on-surface-variant tabular-nums">₹3.40 Cr</p>
+              </div>
+            </div>
+            <div class="w-[132px] shrink-0 rounded-2xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJJzCUGAUYsfA3o2VXPo9iCaCzkJH2wVDl7ibRZScS-XejMBLPEgEjbUPyarHavYVqEUm9R1RpAHHjzlzdoEKB4aPDFpQ0EaD7y0noKLkIw_jNf2tvpyt-rUMAUb1ISyTknJQu9UYS1-S16StDYaKGlmSjJOIeiQhvCWdxLYvZZVOiO1Z-6Nu3WWALZaiosLycSvAHeZUSB0mdw-2GBoVDXRWFMwnMdkEGLyceX8VvhOiXVwAAu577-NX2tbKcj1g" alt="Skyline Penthouse" class="w-full h-20 object-cover" data-stitch-original-src="c39e94771c166e16===../../images/prop_penthouse_terrace.jpg">
+              <div class="p-2">
+                <p class="font-label text-label-sm font-semibold text-light-on-surface truncate">Skyline Terrace</p>
+                <p class="font-body text-body-xs text-light-on-surface-variant tabular-nums">₹4.80 Cr</p>
+              </div>
+            </div>
+            <div class="w-[132px] shrink-0 rounded-2xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4ugeYSaUkE5__8DktHOmOViTnYTRSS95y7xUUwndhJUGVTtTbnhL8vsbIzHGr0L9fuglz_Z1Gv3v6xfUmXltNNzSYtT5REljwx5zjYcOzCzSn6WGyH_ZyG1gfTgG7xWsQXhpob3ALPL9aK2cDrgNyrdvFP5jQgIgbdEH8soD-bxZaFrPVjlklxO3-O3u6v27q6JxM7tpDvx0zGOhXhS79pQ_tqCp1d9pQS2Vu9OqFkH_guCTUzfndVrLxdNiZNg" alt="Terracotta Manor" class="w-full h-20 object-cover" data-stitch-original-src="3df1f9d84afa1f73===../../images/prop_terracotta_villa.jpg">
+              <div class="p-2">
+                <p class="font-label text-label-sm font-semibold text-light-on-surface truncate">Terracotta Manor</p>
+                <p class="font-body text-body-xs text-light-on-surface-variant tabular-nums">₹2.95 Cr</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2.5 pt-1">
+          <a href="https://wa.me/919876543210?text=Hi%2C%20I%27m%20interested%20in%20Saffron%20Courtyard%20Villa" target="_blank" rel="noopener noreferrer" class="flex-1 h-11 px-4 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-md font-semibold flex items-center justify-center gap-2 hover:bg-light-surface-container transition-colors">
+            <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .16 5.33.16 11.9c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.88 11.88 0 0 0 5.75 1.47h.01c6.57 0 11.9-5.33 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44Zm-8.46 18.33h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.28c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.9-9.9 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"></path>
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+          <a href="tel:+919876543210" class="flex-1 h-11 px-4 rounded-full bg-light-primary text-white font-label text-label-md font-semibold flex items-center justify-center gap-2 hover:bg-light-primary-container transition-colors">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">call</span>
+            <span>Call</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Instant Book Visit Modal -->
+    <div id="booking-modal" hidden class="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-end justify-center" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+      <div class="w-full max-w-[390px] bg-light-surface-container-lowest rounded-t-3xl p-5 pb-6 shadow-2xl flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <span class="font-label text-label-sm font-semibold uppercase tracking-wider text-light-primary">Instant Booking</span>
+            <h2 id="booking-modal-title" class="font-headline text-[18px] font-bold text-light-on-surface leading-tight mt-0.5">Book Property Visit</h2>
+          </div>
+          <button type="button" id="close-booking-modal" aria-label="Close booking" class="w-9 h-9 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form id="booking-form" class="flex flex-col gap-3">
+          <div class="flex flex-col gap-1">
+            <label for="booking-name" class="font-label text-label-sm font-semibold text-light-on-surface">Your Name</label>
+            <input id="booking-name" type="text" required placeholder="e.g. Aarav Sharma" class="w-full px-3.5 py-2.5 rounded-xl bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="booking-phone" class="font-label text-label-sm font-semibold text-light-on-surface">WhatsApp Number</label>
+            <div class="flex items-center gap-2">
+              <span class="px-3 py-2.5 rounded-xl bg-light-surface-container-low border border-light-outline-variant font-mono text-body-md font-semibold text-light-on-surface shrink-0">+91</span>
+              <input id="booking-phone" type="tel" inputmode="numeric" required maxlength="10" placeholder="9876543210" class="w-full px-3.5 py-2.5 rounded-xl bg-light-surface-container-low border border-light-outline-variant font-mono text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="booking-date" class="font-label text-label-sm font-semibold text-light-on-surface">Preferred Visit Date</label>
+            <input id="booking-date" type="date" required class="w-full px-3.5 py-2.5 rounded-xl bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="booking-note" class="font-label text-label-sm font-semibold text-light-on-surface">Message (Optional)</label>
+            <input id="booking-note" type="text" placeholder="Morning slot preferred..." class="w-full px-3.5 py-2.5 rounded-xl bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </div>
+          <button type="submit" id="send-booking-btn" class="mt-1 w-full h-12 px-5 rounded-full bg-light-primary hover:bg-light-primary-container text-white font-label text-[15px] font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+            <span>Send Booking</span>
+          </button>
+        </form>
+
+        <div id="booking-success" hidden class="flex flex-col items-center text-center gap-3 py-2">
+          <div class="w-12 h-12 rounded-full bg-light-surface-container-low text-light-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[26px]" aria-hidden="true">check_circle</span>
+          </div>
+          <div>
+            <h3 class="font-title text-title-md font-bold text-light-on-surface">Booking Sent!</h3>
+            <p id="booking-success-summary" class="font-body text-body-sm text-light-on-surface-variant mt-1"></p>
+          </div>
+          <div class="w-full p-3 rounded-xl bg-light-surface-container-low border border-light-outline-variant text-left">
+            <p class="font-label text-[11px] font-semibold uppercase tracking-wider text-light-primary mb-1">WhatsApp Auto-Alert Payload</p>
+            <p id="booking-payload-preview" class="font-body text-[12px] text-light-on-surface leading-relaxed"></p>
+          </div>
+          <div class="w-full flex items-center gap-2 pt-1">
+            <button type="button" id="booking-done-btn" class="flex-1 h-11 rounded-full bg-light-primary hover:bg-light-primary-container text-white font-label text-label-md font-semibold">Done</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Saved / Action Toast Notification -->
+    <div id="fav-toast" hidden class="fixed bottom-20 left-1/2 -translate-x-1/2 z-40 px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary shadow-lg flex items-center gap-3 whitespace-nowrap">
+      <span class="inline-flex items-center gap-1.5 font-label text-label-sm">
+        <span class="material-symbols-outlined text-body-md text-light-error" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+        <span id="fav-toast-text">Saved to Favorites</span>
+      </span>
+      <a href="../saved-properties/SavedProperties.html" class="font-label text-label-sm text-light-secondary-container underline underline-offset-2">View Saved</a>
+    </div>
+
+  </div>
+
+  <script>
+    const thumbBtns = document.querySelectorAll('.thumb-btn');
+    const heroTrack = document.getElementById('hero-gallery-track');
+    const heroSection = document.getElementById('hero-gallery-section');
+    const heroDots = document.querySelectorAll('.hero-dot');
+    const photoCounter = document.getElementById('photo-counter');
+    const totalHeroSlides = thumbBtns.length || 4;
+    let currentHeroIdx = 0;
+    let heroAutoTimer = null;
+
+    function goToHeroSlide(idx) {
+      currentHeroIdx = (idx + totalHeroSlides) % totalHeroSlides;
+      if (heroTrack) {
+        heroTrack.style.transform = `translateX(-${currentHeroIdx * 100}%)`;
+      }
+      if (photoCounter) {
+        photoCounter.textContent = `${currentHeroIdx + 1} / ${totalHeroSlides}`;
+      }
+      thumbBtns.forEach((b, i) => {
+        const active = i === currentHeroIdx;
+        b.classList.toggle('border-light-primary', active);
+        b.classList.toggle('border-transparent', !active);
+      });
+      heroDots.forEach((dot, i) => {
+        const active = i === currentHeroIdx;
+        dot.classList.toggle('w-4', active);
+        dot.classList.toggle('w-1.5', !active);
+        dot.classList.toggle('bg-light-on-primary', active);
+        dot.classList.toggle('bg-light-on-primary/55', !active);
+      });
+    }
+
+    function startHeroAutoScroll() {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      clearInterval(heroAutoTimer);
+      heroAutoTimer = setInterval(() => {
+        goToHeroSlide(currentHeroIdx + 1);
+      }, 3200);
+    }
+
+    thumbBtns.forEach((btn, idx) => {
+      btn.addEventListener('click', () => {
+        goToHeroSlide(idx);
+        startHeroAutoScroll();
+      });
+    });
+
+    if (heroSection) {
+      let touchStartX = 0;
+      heroSection.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].clientX;
+      }, { passive: true });
+      heroSection.addEventListener('touchend', (e) => {
+        const diff = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(diff) > 36) {
+          goToHeroSlide(diff < 0 ? currentHeroIdx + 1 : currentHeroIdx - 1);
+          startHeroAutoScroll();
+        }
+      }, { passive: true });
+    }
+
+    startHeroAutoScroll();
+
+    const moreMenuBtn = document.getElementById('more-menu-btn');
+    const moreMenuPopover = document.getElementById('more-menu-popover');
+    if (moreMenuBtn && moreMenuPopover) {
+      moreMenuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const nextOpen = moreMenuPopover.hidden;
+        moreMenuPopover.hidden = !nextOpen;
+        moreMenuBtn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+      });
+      document.addEventListener('click', (e) => {
+        if (!moreMenuPopover.hidden && !moreMenuPopover.contains(e.target) && e.target !== moreMenuBtn) {
+          moreMenuPopover.hidden = true;
+          moreMenuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    let favToastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('fav-toast');
+      const toastText = document.getElementById('fav-toast-text');
+      if (!toast || !toastText) return;
+      toastText.textContent = message;
+      toast.hidden = false;
+      clearTimeout(favToastTimer);
+      favToastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
+    }
+
+    const detailFavBtn = document.getElementById('detail-fav');
+    if (detailFavBtn) {
+      detailFavBtn.addEventListener('click', () => {
+        const icon = detailFavBtn.querySelector('.material-symbols-outlined');
+        const label = document.getElementById('fav-menu-label');
+        const nextSaved = detailFavBtn.getAttribute('aria-pressed') !== 'true';
+
+        detailFavBtn.setAttribute('aria-pressed', nextSaved ? 'true' : 'false');
+        if (icon) {
+          icon.style.fontVariationSettings = nextSaved ? "'FILL' 1" : "'FILL' 0";
+          icon.classList.toggle('text-light-error', nextSaved);
+        }
+        if (label) label.textContent = nextSaved ? 'Saved' : 'Save Property';
+        if (moreMenuPopover) moreMenuPopover.hidden = true;
+
+        try { localStorage.setItem('vastu_fav_saffron', nextSaved ? 'true' : 'false'); } catch (e) {}
+        showToast(nextSaved ? 'Saved to Favorites' : 'Removed from Saved');
+      });
+    }
+
+    const viewProfileBtn = document.getElementById('view-profile-btn');
+    const listerProfileModal = document.getElementById('lister-profile-modal');
+    const closeProfileModal = document.getElementById('close-profile-modal');
+    if (viewProfileBtn && listerProfileModal && closeProfileModal) {
+      viewProfileBtn.addEventListener('click', () => {
+        listerProfileModal.hidden = false;
+      });
+      closeProfileModal.addEventListener('click', () => {
+        listerProfileModal.hidden = true;
+      });
+      listerProfileModal.addEventListener('click', (e) => {
+        if (e.target === listerProfileModal) {
+          listerProfileModal.hidden = true;
+        }
+      });
+    }
+
+    const readMoreBtn = document.getElementById('read-more-btn');
+    const readLessBtn = document.getElementById('read-less-btn');
+    const descShort = document.getElementById('prop-desc-short');
+    const descFull = document.getElementById('prop-desc-full');
+    if (readMoreBtn && readLessBtn && descShort && descFull) {
+      readMoreBtn.addEventListener('click', () => {
+        descShort.hidden = true;
+        descFull.hidden = false;
+      });
+      readLessBtn.addEventListener('click', () => {
+        descFull.hidden = true;
+        descShort.hidden = false;
+      });
+    }
+
+    const shareBtn = document.getElementById('share-btn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', async () => {
+        if (moreMenuPopover) moreMenuPopover.hidden = true;
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: 'Saffron Courtyard Villa — ₹3.40 Cr', text: 'Check out Saffron Courtyard Villa in Vasant Vihar, New Delhi', url: window.location.href });
+          } catch (e) {}
+        } else if (navigator.clipboard) {
+          navigator.clipboard.writeText(window.location.href).catch(() => {});
+        }
+        showToast('Property link copied');
+      });
+    }
+
+    (function loadLinkedProperty() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const propId = params.get('prop');
+        if (!propId) return;
+        const raw = localStorage.getItem('apna_ghar_properties');
+        if (!raw) return;
+        const list = JSON.parse(raw);
+        const match = Array.isArray(list) ? list.find((x) => String(x.id) === String(propId)) : null;
+        if (!match) return;
+        const h1 = document.querySelector('h1');
+        const priceEl = h1 && h1.nextElementSibling;
+        const locSpan = document.querySelector('[aria-label="Property summary"] .font-body span:last-child');
+        const heroImg = document.getElementById('hero-img');
+        if (h1 && match.title) h1.textContent = match.title;
+        if (priceEl && match.price) priceEl.textContent = match.price;
+        if (locSpan && match.loc) locSpan.textContent = match.loc;
+        if (heroImg && match.img) heroImg.src = match.img;
+      } catch (e) {}
+    })();
+
+    (function initRealTimeLocation() {
+      const distBadgeText = document.querySelector('#live-distance-badge span:last-child');
+      const etaText = document.getElementById('live-eta-text');
+      const propLat = 28.5603;
+      const propLng = 77.1617;
+
+      function haversineKm(lat1, lon1, lat2, lon2) {
+        const toRad = (v) => (v * Math.PI) / 180;
+        const R = 6371;
+        const dLat = toRad(lat2 - lat1);
+        const dLon = toRad(lon2 - lon1);
+        const a = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+        return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+      }
+
+      if ('geolocation' in navigator) {
+        navigator.geolocation.watchPosition(
+          (pos) => {
+            const km = haversineKm(pos.coords.latitude, pos.coords.longitude, propLat, propLng);
+            const kmLabel = km < 1 ? `${Math.round(km * 1000)} m away` : `${km.toFixed(1)} km away`;
+            const mins = Math.max(2, Math.round((km / 24) * 60));
+            if (distBadgeText) distBadgeText.textContent = kmLabel;
+            if (etaText) etaText.textContent = `${kmLabel} · ${mins} min drive`;
+          },
+          () => {},
+          { enableHighAccuracy: true, maximumAge: 10000 }
+        );
+      }
+    })();
+
+    (function initInstantBooking() {
+      const openBtn = document.getElementById('open-booking-btn');
+      const modal = document.getElementById('booking-modal');
+      const closeBtn = document.getElementById('close-booking-modal');
+      const doneBtn = document.getElementById('booking-done-btn');
+      const form = document.getElementById('booking-form');
+      const successBox = document.getElementById('booking-success');
+      const successSummary = document.getElementById('booking-success-summary');
+      const payloadPreview = document.getElementById('booking-payload-preview');
+      const dateInput = document.getElementById('booking-date');
+
+      if (!openBtn || !modal || !form) return;
+
+      if (dateInput && !dateInput.value) {
+        const tomorrow = new Date(Date.now() + 86400000);
+        dateInput.value = tomorrow.toISOString().split('T')[0];
+      }
+
+      function openModal() {
+        form.hidden = false;
+        if (successBox) successBox.hidden = true;
+        modal.hidden = false;
+      }
+
+      function closeModal() {
+        modal.hidden = true;
+      }
+
+      openBtn.addEventListener('click', openModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      if (doneBtn) doneBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = (document.getElementById('booking-name').value || '').trim();
+        const phone = (document.getElementById('booking-phone').value || '').replace(/\D/g, '').slice(-10);
+        const date = (document.getElementById('booking-date').value || '').trim();
+        const note = (document.getElementById('booking-note').value || '').trim();
+        const propTitle = (document.querySelector('h1') && document.querySelector('h1').textContent) || 'Saffron Courtyard Villa';
+
+        const message = `New Booking Request: ${propTitle} | Customer: ${name} (+91 ${phone}) | Visit Date: ${date}${note ? ' | Note: ' + note : ''}`;
+        const bookingRecord = {
+          id: Date.now(),
+          property: propTitle,
+          customerName: name,
+          customerPhone: '+91' + phone,
+          ownerPhone: '+919876543210',
+          visitDate: date,
+          note: note,
+          message: message,
+          createdAt: new Date().toISOString()
+        };
+
+        try {
+          const existing = JSON.parse(localStorage.getItem('apna_ghar_bookings') || '[]');
+          existing.unshift(bookingRecord);
+          localStorage.setItem('apna_ghar_bookings', JSON.stringify(existing));
+
+          const webhookUrl = localStorage.getItem('apna_ghar_whatsapp_webhook');
+          if (webhookUrl) {
+            fetch(webhookUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(bookingRecord)
+            }).catch(() => {});
+          }
+        } catch (err) {}
+
+        form.hidden = true;
+        if (successSummary) {
+          successSummary.textContent = `Request saved for ${name} (+91 ${phone}) on ${date}.`;
+        }
+        if (payloadPreview) {
+          payloadPreview.textContent = message;
+        }
+        if (successBox) successBox.hidden = false;
+      });
+    })();
+
+    (function initMoreProperties() {
+      const listEl = document.getElementById('more-properties-list');
+      const filterChips = Array.from(document.querySelectorAll('.more-filter-chip'));
+      if (!listEl) return;
+
+      function getAllProperties() {
+        try {
+          const raw = localStorage.getItem('apna_ghar_properties');
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+          }
+        } catch (e) {}
+        return Array.isArray(window.APNA_GHAR_DEFAULT_PROPERTIES) ? window.APNA_GHAR_DEFAULT_PROPERTIES : [];
+      }
+
+      let currentPropId = new URLSearchParams(window.location.search).get('prop') || '101';
+      let activeFilter = 'all';
+
+      function applyPropertyToDetail(item) {
+        if (!item) return;
+        currentPropId = String(item.id);
+        const h1 = document.querySelector('h1');
+        const priceEl = h1 && h1.nextElementSibling;
+        const locSpan = document.querySelector('[aria-label="Property summary"] .font-body span:last-child');
+        const heroImg = document.getElementById('hero-img');
+        const liveAddr = document.getElementById('live-address-text');
+        const listerName = document.getElementById('lister-name');
+        const waBtn = document.getElementById('whatsapp-btn');
+        if (h1 && item.title) h1.textContent = item.title;
+        if (priceEl && item.price) priceEl.textContent = item.price;
+        if (locSpan && item.loc) locSpan.textContent = item.loc;
+        if (heroImg && item.img) heroImg.src = item.img;
+        if (liveAddr && item.loc) liveAddr.textContent = item.loc;
+        if (listerName && item.owner) listerName.textContent = item.owner;
+        if (waBtn && item.title) {
+          waBtn.href = 'https://wa.me/919876543210?text=' + encodeURIComponent("Hi, I'm interested in " + item.title);
+        }
+        try {
+          const url = new URL(window.location.href);
+          url.searchParams.set('prop', String(item.id));
+          window.history.replaceState(null, '', url.toString());
+        } catch (e) {}
+        renderMoreProperties();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function renderMoreProperties() {
+        const all = getAllProperties();
+        const filtered = all.filter((item) => {
+          if (String(item.id) === String(currentPropId)) return false;
+          if (activeFilter === 'all') return true;
+          if (activeFilter === 'rent') return item.mode === 'rent';
+          return String(item.category || '').toLowerCase() === activeFilter.toLowerCase();
+        }).slice(0, 6);
+
+        if (filtered.length === 0) {
+          listEl.innerHTML = '<p class="font-body text-body-sm text-light-on-surface-variant py-3 text-center">No other properties in this category.</p>';
+          return;
+        }
+
+        listEl.innerHTML = filtered.map((item) => {
+          const modeLabel = item.mode === 'rent' ? 'For Rent' : 'For Sale';
+          const catLabel = item.category || 'Home';
+          const specsText = (item.beds && item.sqft)
+            ? `${item.beds} · ${item.sqft}`
+            : (item.specs || '3 Bed · 1,850 sq.ft');
+          const rating = item.rating || '4.8';
+          return `
+            <article class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/70 shadow-sm p-2.5 flex flex-col gap-2.5">
+              <div class="relative rounded-xl overflow-hidden">
+                <a href="?prop=${item.id}" data-prop-id="${item.id}" class="more-prop-card block">
+                  <img src="${item.img}" alt="${item.title}" class="w-full h-44 object-cover">
+                </a>
+                <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5 pointer-events-none">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-sm text-white font-label text-[11px]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                    <span>${modeLabel}</span>
+                  </span>
+                  <span class="px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-sm text-white font-label text-[11px]">${catLabel}</span>
+                </div>
+              </div>
+              <div class="px-0.5 flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-title text-title-md font-bold text-light-primary tabular-nums">${item.price}</span>
+                  <span class="inline-flex items-center gap-1 font-label text-label-sm font-semibold text-light-on-surface">
+                    <span class="material-symbols-outlined text-[15px] text-accent" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="tabular-nums">${rating}</span>
+                  </span>
+                </div>
+                <a href="?prop=${item.id}" data-prop-id="${item.id}" class="more-prop-card">
+                  <h3 class="font-title text-title-md font-semibold text-light-on-surface truncate">${item.title}</h3>
+                </a>
+                <p class="inline-flex items-center gap-1 font-body text-[12px] text-light-on-surface-variant truncate">
+                  <span class="material-symbols-outlined text-[14px] shrink-0" aria-hidden="true">location_on</span>
+                  <span class="truncate">${item.loc}</span>
+                </p>
+                <div class="pt-1.5 flex items-center justify-between gap-2">
+                  <span class="font-body text-[12px] text-light-on-surface-variant tabular-nums">${specsText}</span>
+                  <a href="?prop=${item.id}" data-prop-id="${item.id}" class="more-prop-card px-3.5 py-1.5 rounded-full bg-light-primary text-white font-label text-label-sm flex items-center gap-1 hover:bg-light-primary-container transition-colors shrink-0">
+                    <span>View Home</span>
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        listEl.querySelectorAll('.more-prop-card').forEach((card) => {
+          card.addEventListener('click', (e) => {
+            e.preventDefault();
+            const id = card.getAttribute('data-prop-id');
+            const selected = all.find((x) => String(x.id) === String(id));
+            if (selected) applyPropertyToDetail(selected);
+          });
+        });
+      }
+
+      filterChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeFilter = chip.getAttribute('data-more-filter') || 'all';
+          filterChips.forEach((c) => {
+            const active = c === chip;
+            c.className = active
+              ? 'more-filter-chip px-3.5 py-1.5 rounded-full bg-light-primary text-white font-label text-[12px] font-semibold shrink-0'
+              : 'more-filter-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-[12px] font-medium shrink-0 hover:text-light-on-surface';
+          });
+          renderMoreProperties();
+        });
+      });
+
+      renderMoreProperties();
+    })();
+  </script>
+
+
+</body></html>
